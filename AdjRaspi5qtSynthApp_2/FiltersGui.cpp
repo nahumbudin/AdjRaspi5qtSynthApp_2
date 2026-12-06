@@ -618,7 +618,7 @@ void Dialog_AnalogSynth_1900x1000::copy_filter1_to_filter2()
 	on_filter2_freq_mod_lfo_combo_changed(mod_synth_get_active_filter_1_Freq_mod_lfo());
 	on_filter2_freq_mod_level_lfo_slider_changed(mod_synth_get_active_filter_1_Freq_mod_lfo_level());
 	on_filter2_freq_mod_adsr_combo_changed(mod_synth_get_active_filter_1_Freq_mod_env());
-	on_filter2_freq_mod_level_adsr_slider_hanged(mod_synth_get_active_filter_1_Freq_mod_env_level());
+	on_filter2_freq_mod_level_adsr_slider_changed(mod_synth_get_active_filter_1_Freq_mod_env_level());
 }
 
 void Dialog_AnalogSynth_1900x1000::on_filter1_freq_dial_changed(int val)
@@ -852,7 +852,7 @@ void Dialog_AnalogSynth_1900x1000::on_filter1_freq_mod_adsr_combo_changed(int va
 	this->setFocus(Qt::ActiveWindowFocusReason);
 }
 
-void Dialog_AnalogSynth_1900x1000::on_filter1_freq_mod_level_adsr_slider_hanged(int val)
+void Dialog_AnalogSynth_1900x1000::on_filter1_freq_mod_level_adsr_slider_changed(int val)
 {
 	ui->verticalSlider_FilterFreqModAdsrLevel_1->blockSignals(true);
 	ui->verticalSlider_FilterFreqModAdsrLevel_1->setValue(val);
@@ -1022,7 +1022,7 @@ void Dialog_AnalogSynth_1900x1000::on_filter2_freq_mod_adsr_combo_changed(int va
 	this->setFocus(Qt::ActiveWindowFocusReason);
 }
 
-void Dialog_AnalogSynth_1900x1000::on_filter2_freq_mod_level_adsr_slider_hanged(int val)
+void Dialog_AnalogSynth_1900x1000::on_filter2_freq_mod_level_adsr_slider_changed(int val)
 {
 	ui->verticalSlider_FilterFreqModAdsrLevel_2->blockSignals(true);
 	ui->verticalSlider_FilterFreqModAdsrLevel_2->setValue(val);

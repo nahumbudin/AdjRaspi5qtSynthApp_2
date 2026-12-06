@@ -330,7 +330,7 @@ protected slots:
 	void on_filter1_freq_mod_lfo_combo_changed(int val);
 	void on_filter1_freq_mod_level_lfo_slider_changed(int val);
 	void on_filter1_freq_mod_adsr_combo_changed(int val);
-	void on_filter1_freq_mod_level_adsr_slider_hanged(int val);
+	void on_filter1_freq_mod_level_adsr_slider_changed(int val);
 
 	void on_filter2_freq_dial_changed(int val);
 	void on_filter2_q_dial_changed(int val);
@@ -340,7 +340,7 @@ protected slots:
 	void on_filter2_freq_mod_lfo_combo_changed(int val);
 	void on_filter2_freq_mod_level_lfo_slider_changed(int val);
 	void on_filter2_freq_mod_adsr_combo_changed(int val);
-	void on_filter2_freq_mod_level_adsr_slider_hanged(int val);
+	void on_filter2_freq_mod_level_adsr_slider_changed(int val);
 	void on_filter2_track_filter1_checkbox_changed(bool val);
 
 	void on_distortion1_drive_dial_changed(int val);

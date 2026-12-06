@@ -134,6 +134,11 @@ void Dialog_HammondOrgan::control_box_event_received(int evnt, uint16_t val)
 
 void Dialog_HammondOrgan::init_gui_elements()
 {
+	std::array<int, 9> values;
+
+	values[0] = _HAMMOND_ORGAN_EVENT;
+	values[1] = _HAMMOND_SUB_MODULE_OSC_EVENT;
+	
 	// Initialize GUI elements
 
 	ui->comboBox_HammondTuneOctave->blockSignals(true);
@@ -146,17 +151,56 @@ void Dialog_HammondOrgan::init_gui_elements()
 	ui->comboBox_HammondTuneOctave->setFrameWidth(2);
 	ui->comboBox_HammondTuneOctave->setCurrentIndex(mod_synth_get_active_osc1_detune_octave() - mod_synth_get_osc_detune_min_octave());
 
+	values[2] = _HAMMOND_ORGAN_DETUNE_OCTAVE;
+	values[3] = _OSC_DETUNE_MAX_OCTAVE;
+	values[4] = _OSC_DETUNE_MIN_OCTAVE;
+	values[5] = _OSC_DETUNE_MAX_OCTAVE;
+	values[6] = _OSC_DETUNE_MIN_OCTAVE;
+	values[7] = _ML_TRAINNING_MODE_FIXED_PARAM; // Default.
+	values[8] = _WIDGET_TYPE_COMBOBOX;
+
+	MainWindow::widgets_map_ml_training_info[ui->comboBox_HammondTuneOctave] = values;
+
+	// Register for click detection
+	MainWindow::get_instance()->register_widget_for_click_detection(ui->comboBox_HammondTuneOctave);
+
 	ui->comboBox_HammondTuneSemitones->setTextAlignment(Qt::AlignCenter);
 	ui->comboBox_HammondTuneSemitones->setBackgroundColor(_CONTROLS_COLOR_DARK_GRAY);
 	ui->comboBox_HammondTuneSemitones->setFrameColor(_CONTROLS_COLOR_YELLOW);
 	ui->comboBox_HammondTuneSemitones->setFrameWidth(2);
 	ui->comboBox_HammondTuneSemitones->setCurrentIndex(mod_synth_get_active_osc1_detune_semitones() - mod_synth_get_osc_detune_min_semitones());
 
+	values[2] = _HAMMOND_ORGAN_DETUNE_SEMITONES;
+	values[3] = _OSC_DETUNE_MAX_SEMITONES;
+	values[4] = _OSC_DETUNE_MIN_SEMITONES;
+	values[5] = _OSC_DETUNE_MAX_SEMITONES;
+	values[6] = _OSC_DETUNE_MIN_SEMITONES;
+	values[7] = _ML_TRAINNING_MODE_FIXED_PARAM; // Default.
+	values[8] = _WIDGET_TYPE_COMBOBOX;
+
+	MainWindow::widgets_map_ml_training_info[ui->comboBox_HammondTuneSemitones] = values;
+
+	// Register for click detection
+	MainWindow::get_instance()->register_widget_for_click_detection(ui->comboBox_HammondTuneSemitones);
+
 	ui->comboBox_HammondTuneCents->setTextAlignment(Qt::AlignCenter);
 	ui->comboBox_HammondTuneCents->setBackgroundColor(_CONTROLS_COLOR_DARK_GRAY);
 	ui->comboBox_HammondTuneCents->setFrameColor(_CONTROLS_COLOR_RED);
 	ui->comboBox_HammondTuneCents->setFrameWidth(2);
 	ui->comboBox_HammondTuneCents->setCurrentIndex(mod_synth_get_active_osc1_detune_cents() - mod_synth_get_osc_detune_min_cents() * 4.f);
+
+	values[2] = _HAMMOND_ORGAN_DETUNE_CENTS;
+	values[3] = (int)(_OSC_DETUNE_MAX_CENTS * 4); // _OSC_DETUNE_CENTS_FACTORIAL
+	values[4] = (int)(_OSC_DETUNE_MIN_CENTS * 4);
+	values[5] = (int)(_OSC_DETUNE_MAX_CENTS * 4);
+	values[6] = (int)(_OSC_DETUNE_MIN_CENTS * 4);
+	values[7] = _ML_TRAINNING_MODE_FIXED_PARAM; // Default.
+	values[8] = _WIDGET_TYPE_COMBOBOX;
+
+	MainWindow::widgets_map_ml_training_info[ui->comboBox_HammondTuneCents] = values;
+
+	// Register for click detection
+	MainWindow::get_instance()->register_widget_for_click_detection(ui->comboBox_HammondTuneCents);
 
 	for (int i = _OSC_DETUNE_MIN_OCTAVE; i <= _OSC_DETUNE_MAX_OCTAVE; i++)
 	{
@@ -262,6 +306,124 @@ void Dialog_HammondOrgan::init_gui_elements()
 	
 	bar_level_sliders[8]->setTipColor(QColor(220, 220, 220));
 	bar_level_sliders[8]->setGripLineColor(_CONTROLS_COLOR_BLUE);
+
+	values[2] = _HAMMOND_ORGAN_DRAWBAR_LEVEL_1;
+	values[3] = _HAMMOND_ORGAN_DRAWBAR_MAX_VALUE;
+	values[4] = _HAMMOND_ORGAN_DRAWBAR_MIN_VALUE;
+	values[5] = _HAMMOND_ORGAN_DRAWBAR_MAX_VALUE;
+	values[6] = _HAMMOND_ORGAN_DRAWBAR_MIN_VALUE;
+	values[7] = _ML_TRAINNING_MODE_FIXED_PARAM; // Default.
+	values[8] = _WIDGET_TYPE_SLIDER;
+
+	MainWindow::widgets_map_ml_training_info[bar_level_sliders[0]] = values;
+
+	// Register for click detection
+	MainWindow::get_instance()->register_widget_for_click_detection(bar_level_sliders[0]);
+
+	values[2] = _HAMMOND_ORGAN_DRAWBAR_LEVEL_2;
+	values[3] = _HAMMOND_ORGAN_DRAWBAR_MAX_VALUE;
+	values[4] = _HAMMOND_ORGAN_DRAWBAR_MIN_VALUE;
+	values[5] = _HAMMOND_ORGAN_DRAWBAR_MAX_VALUE;
+	values[6] = _HAMMOND_ORGAN_DRAWBAR_MIN_VALUE;
+	values[7] = _ML_TRAINNING_MODE_FIXED_PARAM; // Default.
+	values[8] = _WIDGET_TYPE_SLIDER;
+
+	MainWindow::widgets_map_ml_training_info[bar_level_sliders[1]] = values;
+
+	// Register for click detection
+	MainWindow::get_instance()->register_widget_for_click_detection(bar_level_sliders[1]);
+
+	values[2] = _HAMMOND_ORGAN_DRAWBAR_LEVEL_3;
+	values[3] = _HAMMOND_ORGAN_DRAWBAR_MAX_VALUE;
+	values[4] = _HAMMOND_ORGAN_DRAWBAR_MIN_VALUE;
+	values[5] = _HAMMOND_ORGAN_DRAWBAR_MAX_VALUE;
+	values[6] = _HAMMOND_ORGAN_DRAWBAR_MIN_VALUE;
+	values[7] = _ML_TRAINNING_MODE_FIXED_PARAM; // Default.
+	values[8] = _WIDGET_TYPE_SLIDER;
+
+	MainWindow::widgets_map_ml_training_info[bar_level_sliders[2]] = values;
+
+	// Register for click detection
+	MainWindow::get_instance()->register_widget_for_click_detection(bar_level_sliders[2]);
+
+	values[2] = _HAMMOND_ORGAN_DRAWBAR_LEVEL_4;
+	values[3] = _HAMMOND_ORGAN_DRAWBAR_MAX_VALUE;
+	values[4] = _HAMMOND_ORGAN_DRAWBAR_MIN_VALUE;
+	values[5] = _HAMMOND_ORGAN_DRAWBAR_MAX_VALUE;
+	values[6] = _HAMMOND_ORGAN_DRAWBAR_MIN_VALUE;
+	values[7] = _ML_TRAINNING_MODE_FIXED_PARAM; // Default.
+	values[8] = _WIDGET_TYPE_SLIDER;
+
+	MainWindow::widgets_map_ml_training_info[bar_level_sliders[3]] = values;
+
+	// Register for click detection
+	MainWindow::get_instance()->register_widget_for_click_detection(bar_level_sliders[3]);
+
+	values[2] = _HAMMOND_ORGAN_DRAWBAR_LEVEL_5;
+	values[3] = _HAMMOND_ORGAN_DRAWBAR_MAX_VALUE;
+	values[4] = _HAMMOND_ORGAN_DRAWBAR_MIN_VALUE;
+	values[5] = _HAMMOND_ORGAN_DRAWBAR_MAX_VALUE;
+	values[6] = _HAMMOND_ORGAN_DRAWBAR_MIN_VALUE;
+	values[7] = _ML_TRAINNING_MODE_FIXED_PARAM; // Default.
+	values[8] = _WIDGET_TYPE_SLIDER;
+
+	MainWindow::widgets_map_ml_training_info[bar_level_sliders[4]] = values;
+
+	// Register for click detection
+	MainWindow::get_instance()->register_widget_for_click_detection(bar_level_sliders[4]);
+
+	values[2] = _HAMMOND_ORGAN_DRAWBAR_LEVEL_6;
+	values[3] = _HAMMOND_ORGAN_DRAWBAR_MAX_VALUE;
+	values[4] = _HAMMOND_ORGAN_DRAWBAR_MIN_VALUE;
+	values[5] = _HAMMOND_ORGAN_DRAWBAR_MAX_VALUE;
+	values[6] = _HAMMOND_ORGAN_DRAWBAR_MIN_VALUE;
+	values[7] = _ML_TRAINNING_MODE_FIXED_PARAM; // Default.
+	values[8] = _WIDGET_TYPE_SLIDER;
+
+	MainWindow::widgets_map_ml_training_info[bar_level_sliders[5]] = values;
+
+	// Register for click detection
+	MainWindow::get_instance()->register_widget_for_click_detection(bar_level_sliders[5]);
+
+	values[2] = _HAMMOND_ORGAN_DRAWBAR_LEVEL_7;
+	values[3] = _HAMMOND_ORGAN_DRAWBAR_MAX_VALUE;
+	values[4] = _HAMMOND_ORGAN_DRAWBAR_MIN_VALUE;
+	values[5] = _HAMMOND_ORGAN_DRAWBAR_MAX_VALUE;
+	values[6] = _HAMMOND_ORGAN_DRAWBAR_MIN_VALUE;
+	values[7] = _ML_TRAINNING_MODE_FIXED_PARAM; // Default.
+	values[8] = _WIDGET_TYPE_SLIDER;
+
+	MainWindow::widgets_map_ml_training_info[bar_level_sliders[6]] = values;
+
+	// Register for click detection
+	MainWindow::get_instance()->register_widget_for_click_detection(bar_level_sliders[6]);
+
+	values[2] = _HAMMOND_ORGAN_DRAWBAR_LEVEL_8;
+	values[3] = _HAMMOND_ORGAN_DRAWBAR_MAX_VALUE;
+	values[4] = _HAMMOND_ORGAN_DRAWBAR_MIN_VALUE;
+	values[5] = _HAMMOND_ORGAN_DRAWBAR_MAX_VALUE;
+	values[6] = _HAMMOND_ORGAN_DRAWBAR_MIN_VALUE;
+	values[7] = _ML_TRAINNING_MODE_FIXED_PARAM; // Default.
+	values[8] = _WIDGET_TYPE_SLIDER;
+
+	MainWindow::widgets_map_ml_training_info[bar_level_sliders[7]] = values;
+
+	// Register for click detection
+	MainWindow::get_instance()->register_widget_for_click_detection(bar_level_sliders[7]);
+
+	values[2] = _HAMMOND_ORGAN_DRAWBAR_LEVEL_9;
+	values[3] = _HAMMOND_ORGAN_DRAWBAR_MAX_VALUE;
+	values[4] = _HAMMOND_ORGAN_DRAWBAR_MIN_VALUE;
+	values[5] = _HAMMOND_ORGAN_DRAWBAR_MAX_VALUE;
+	values[6] = _HAMMOND_ORGAN_DRAWBAR_MIN_VALUE;
+	values[7] = _ML_TRAINNING_MODE_FIXED_PARAM; // Default.
+	values[8] = _WIDGET_TYPE_SLIDER;
+
+	MainWindow::widgets_map_ml_training_info[bar_level_sliders[8]] = values;
+
+	// Register for click detection
+	MainWindow::get_instance()->register_widget_for_click_detection(bar_level_sliders[8]);
+	
 	
 	ui->dial_HammondSendFilter1->setKnobColor(_KNOBS_COLOR);
 	ui->dial_HammondSendFilter1->setCircleColor(_CONTROLS_COLOR_GRAY);
@@ -269,11 +431,37 @@ void Dialog_HammondOrgan::init_gui_elements()
 
 	ui->spinBox_HammondSendFilter1->setValue(40);
 
+	values[2] = _HAMMOND_ORGAN_SEND_FILTER_1;
+	values[3] = 100;
+	values[4] = 0;
+	values[5] = 100;
+	values[6] = 0;
+	values[7] = _ML_TRAINNING_MODE_FIXED_PARAM; // Default.
+	values[8] = _WIDGET_TYPE_DIAL;
+
+	MainWindow::widgets_map_ml_training_info[ui->dial_HammondSendFilter1] = values;
+
+	// Register for click detection
+	MainWindow::get_instance()->register_widget_for_click_detection(ui->dial_HammondSendFilter1);
+
 	ui->dial_HammondSendFilter2->setKnobColor(_KNOBS_COLOR);
 	ui->dial_HammondSendFilter2->setCircleColor(_CONTROLS_COLOR_PURPLE);
 	ui->dial_HammondSendFilter2->setValue(40);
 
 	ui->spinBox_HammondSendFilter2->setValue(40);
+
+	values[2] = _HAMMOND_ORGAN_SEND_FILTER_2;
+	values[3] = 100;
+	values[4] = 0;
+	values[5] = 100;
+	values[6] = 0;
+	values[7] = _ML_TRAINNING_MODE_FIXED_PARAM; // Default.
+	values[8] = _WIDGET_TYPE_DIAL;
+
+	MainWindow::widgets_map_ml_training_info[ui->dial_HammondSendFilter2] = values;
+
+	// Register for click detection
+	MainWindow::get_instance()->register_widget_for_click_detection(ui->dial_HammondSendFilter2);
 
 	ui->dial_HammondLeslieSpeed->setKnobColor(_KNOBS_COLOR);
 	ui->dial_HammondLeslieSpeed->setCircleColor(_CONTROLS_COLOR_BLUE);
@@ -281,11 +469,37 @@ void Dialog_HammondOrgan::init_gui_elements()
 
 	ui->spinBox_HammondLeslieSpeed->setValue(50);
 
+	values[2] = _HAMMOND_ORGAN_LESLIE_SPEED;
+	values[3] = 100;
+	values[4] = 0;
+	values[5] = 100;
+	values[6] = 0;
+	values[7] = _ML_TRAINNING_MODE_FIXED_PARAM; // Default.
+	values[8] = _WIDGET_TYPE_DIAL;
+
+	MainWindow::widgets_map_ml_training_info[ui->dial_HammondLeslieSpeed] = values;
+
+	// Register for click detection
+	MainWindow::get_instance()->register_widget_for_click_detection(ui->dial_HammondLeslieSpeed);
+
 	ui->dial_HammondLeslieLevel->setKnobColor(_KNOBS_COLOR);
 	ui->dial_HammondLeslieLevel->setCircleColor(_CONTROLS_COLOR_GREEN);
 	ui->dial_HammondLeslieLevel->setValue(0);
 
 	ui->spinBox_HammondLeslieLevel->setValue(0);
+
+	values[2] = _HAMMOND_ORGAN_LESLIE_LEVEL;
+	values[3] = 100;
+	values[4] = 0;
+	values[5] = 100;
+	values[6] = 0;
+	values[7] = _ML_TRAINNING_MODE_FIXED_PARAM; // Default.
+	values[8] = _WIDGET_TYPE_DIAL;
+
+	MainWindow::widgets_map_ml_training_info[ui->dial_HammondLeslieLevel] = values;
+
+	// Register for click detection
+	MainWindow::get_instance()->register_widget_for_click_detection(ui->dial_HammondLeslieLevel);
 
 	ui->pushButton_HammondPresetOpen->setFrameColor(_CONTROLS_COLOR_PURPLE);
 	ui->pushButton_HammondPresetOpen->setBackgroundColor(_CONTROLS_COLOR_VERY_DARK_GRAY);
@@ -303,12 +517,39 @@ void Dialog_HammondOrgan::init_gui_elements()
 	ui->comboBox_HammondPercussionMode->setTextAlignment(Qt::AlignCenter);
 	ui->comboBox_HammondPercussionMode->blockSignals(false);
 
+	values[2] = _HAMMOND_ORGAN_PERCUSSION_MODE;
+	values[3] = _HAMMOND_ORGAN_PERCUSION_MODE_3RD_NORM_FAST;
+	values[4] = _HAMMOND_ORGAN_PERCUSION_MODE_OFF;
+	values[5] = _HAMMOND_ORGAN_PERCUSION_MODE_3RD_NORM_FAST;
+	values[6] = _HAMMOND_ORGAN_PERCUSION_MODE_OFF;
+	values[7] = _ML_TRAINNING_MODE_FIXED_PARAM; // Default.
+	values[8] = _WIDGET_TYPE_COMBOBOX;
+
+	MainWindow::widgets_map_ml_training_info[ui->comboBox_HammondPercussionMode] = values;
+
+	// Register for click detection
+	MainWindow::get_instance()->register_widget_for_click_detection(ui->comboBox_HammondPercussionMode);
+	
+
 	ui->checkBox_HammondSquareWave->setLedStyle(true);
 	ui->checkBox_HammondSquareWave->setLedOnColor(_CONTROLS_COLOR_GREEN);
 	ui->checkBox_HammondSquareWave->setFrameColor(_CONTROLS_COLOR_BLUE);
 	ui->checkBox_HammondSquareWave->setBackgroundColor(_CONTROLS_COLOR_BLACK);
 	ui->checkBox_HammondSquareWave->setCheckBoxSize(16);
 	ui->checkBox_HammondSquareWave->setFrameWidth(2);
+
+	values[2] = _HAMMOND_ORGAN_SQUARE_WAVE_ENABLE;
+	values[3] = 1;
+	values[4] = 0;
+	values[5] = 1;
+	values[6] = 0;
+	values[7] = _ML_TRAINNING_MODE_FIXED_PARAM; // Default.
+	values[8] = _WIDGET_TYPE_CHECKBOX;
+
+	MainWindow::widgets_map_ml_training_info[ui->checkBox_HammondSquareWave] = values;
+
+	// Register for click detection
+	MainWindow::get_instance()->register_widget_for_click_detection(ui->checkBox_HammondSquareWave);
 
 	ui->frame_HammondControl->setBorderColor(_CONTROLS_COLOR_GRAY);
 	ui->frame_HammondControl->setBorderWidth(3);
@@ -1075,7 +1316,7 @@ void Dialog_HammondOrgan::on_percussion_mode_combobox_changed(int val)
 	ui->comboBox_HammondPercussionMode->setCurrentIndex(val);
 	ui->comboBox_HammondPercussionMode->blockSignals(false);
 
-	mod_synth_set_hammond_organ_param_value(_HAMMOND_ORGAN_EVENT, _HAMMOND_ORGAN_PERCUSSION_MODE, val);
+	mod_synth_set_hammond_organ_param_value(_HAMMOND_ORGAN_EVENT, _HAMMOND_ORGAN_PERCUSSION_MODE, val + _HAMMOND_ORGAN_PERCUSION_MODE_OFF);
 
 	/* Set focus back on the Dialog */
 	this->setFocus(Qt::ActiveWindowFocusReason);
@@ -1368,7 +1609,7 @@ void Dialog_HammondOrgan::update_gui()
 		ui->verticalSlider_HammondLevel_9->setValue(val);
 	}
 
-	val = mod_synth_get_hammond_organ_param_value(_HAMMOND_ORGAN_EVENT, _HAMMOND_ORGAN_PERCUSSION_MODE);
+	val = mod_synth_get_hammond_organ_param_value(_HAMMOND_ORGAN_EVENT, _HAMMOND_ORGAN_PERCUSSION_MODE) - _HAMMOND_ORGAN_PERCUSION_MODE_OFF;
 	if (val != prev_percussion_mode_val && val >= 0 && val < string_hammond_modes_list.size())
 	{
 		prev_percussion_mode_val = val;

@@ -24,9 +24,11 @@
 
 void MainWindow::init_dictionaries()
 {
+	submodules_names_map[_HAMMOND_SUB_MODULE_OSC_EVENT] = "None";
+	
 	modules_names_map[_MOD_SYNTH_EVENT] = "Analog Synthesizer";
-	
-	
+	modules_names_map[_HAMMOND_ORGAN_EVENT] = "Hammond Organ";
+
 	submodules_names_map[_OSC_1_EVENT] = "Oscillator 1";
 	submodules_names_map[_OSC_2_EVENT] = "Oscillator 2";
 	submodules_names_map[_MSO_1_EVENT] = "MSO Synth";
@@ -158,5 +160,37 @@ void MainWindow::init_dictionaries()
 	params_names_map[_MOD_LFO_RATE] = "LFO Rate";
 	params_names_map[_MOD_LFO_SYMMETRY] = "LFO Symmetry";
 	params_names_map[_MOD_LFO_WAVEFORM] = "LFO Waveform";
+
+	params_names_map[_HAMMOND_ORGAN_SEND_FILTER_1] = "Hammond Send Filter 1";
+	params_names_map[_HAMMOND_ORGAN_SEND_FILTER_2] = "Hammond Send Filter 2";
+	params_names_map[_HAMMOND_ORGAN_SQUARE_WAVE_ENABLE] = "Hammond Square Wave";
+	params_names_map[_HAMMOND_ORGAN_LESLIE_SPEED] = "Hammond Leslie Speed";
+	params_names_map[_HAMMOND_ORGAN_LESLIE_LEVEL] = "Hammond Leslie Level";
+
+	params_names_map[_HAMMOND_ORGAN_DRAWBAR_LEVEL_1] = "Hammond Drawbar 16";
+	params_names_map[_HAMMOND_ORGAN_DRAWBAR_LEVEL_2] = "Hammond Drawbar 5 1/3";
+	params_names_map[_HAMMOND_ORGAN_DRAWBAR_LEVEL_3] = "Hammond Drawbar 8";
+	params_names_map[_HAMMOND_ORGAN_DRAWBAR_LEVEL_4] = "Hammond Drawbar 4";
+	params_names_map[_HAMMOND_ORGAN_DRAWBAR_LEVEL_5] = "Hammond Drawbar 2 2/3";
+	params_names_map[_HAMMOND_ORGAN_DRAWBAR_LEVEL_6] = "Hammond Drawbar 2";
+	params_names_map[_HAMMOND_ORGAN_DRAWBAR_LEVEL_7] = "Hammond Drawbar 1 3/5";
+	params_names_map[_HAMMOND_ORGAN_DRAWBAR_LEVEL_8] = "Hammond Drawbar 1 1/3";
+	params_names_map[_HAMMOND_ORGAN_DRAWBAR_LEVEL_9] = "Hammond Drawbar 1";
+
+	params_names_map[_HAMMOND_ORGAN_PERCUSSION_MODE] = "Hammond Percussion Mode";
+
+	params_names_map[_HAMMOND_ORGAN_PERCUSION_MODE_OFF] = "Percussion OFF";
+	params_names_map[_HAMMOND_ORGAN_PERCUSION_MODE_2ND_SOFT_SLOW] = "Percussion 2nd Soft Slow";
+	params_names_map[_HAMMOND_ORGAN_PERCUSION_MODE_2ND_SOFT_FAST] = "Percussion 2nd Soft Fast";
+	params_names_map[_HAMMOND_ORGAN_PERCUSION_MODE_2ND_NORM_SLOW] = "Percussion 2nd Norm Slow";
+	params_names_map[_HAMMOND_ORGAN_PERCUSION_MODE_2ND_NORM_FAST] = "Percussion 2nd Norm Fast";
+	params_names_map[_HAMMOND_ORGAN_PERCUSION_MODE_3RD_SOFT_SLOW] = "Percussion 3rd Soft Slow";
+	params_names_map[_HAMMOND_ORGAN_PERCUSION_MODE_3RD_SOFT_FAST] = "Percussion 3rd Soft Fast";
+	params_names_map[_HAMMOND_ORGAN_PERCUSION_MODE_3RD_NORM_SLOW] = "Percussion 3rd Norm Slow";
+	params_names_map[_HAMMOND_ORGAN_PERCUSION_MODE_3RD_NORM_FAST] = "Percussion 3rd Norm Fast";
+
+	params_names_map[_HAMMOND_ORGAN_DETUNE_OCTAVE] = "Detune Octave";
+	params_names_map[_HAMMOND_ORGAN_DETUNE_SEMITONES] = "Detune Semitones";
+	params_names_map[_HAMMOND_ORGAN_DETUNE_CENTS] = "Detune Cents";
 }
 
