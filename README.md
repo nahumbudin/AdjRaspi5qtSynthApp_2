@@ -27,15 +27,27 @@
 ![FluidSynth](Screenshots/FluidSynth.jpg)
 
 ### Hammond Organ
-![Hammond Organ](Screenshots/HammondOrgan.jpg)
+[Listen to Audio Demo](https://raw.githubusercontent.com/nahumbudin/AdjRaspi5qtSynthApp_2/master/audio/Hammond_WhiterShadeOfPale.mp3)
+
+
+ ![Hammond Organ](Screenshots/HammondOrgan.jpg)
 
 ### Karplus-Strong String Synth
+[Listen to Audio Demo](https://raw.githubusercontent.com/nahumbudin/AdjRaspi5qtSynthApp_2/master/audio/StringsSynth.mp3)
+
+
 ![Karplus-Strong String Synth](Screenshots/Karplus-Strong-StringSynth.jpg)
 
 ### PAD Inverse FFT Synth
+[Listen to Audio Demo](https://raw.githubusercontent.com/nahumbudin/AdjRaspi5qtSynthApp_2/master/audio/Hammond_PADsynth.mp3)
+
+
 ![PAD Inverse FFT Synth](Screenshots/PAD_InvFFT_Synth.jpg)
 
 ### Morphed Sine MSO Synth
+[Listen to Audio Demo](https://raw.githubusercontent.com/nahumbudin/AdjRaspi5qtSynthApp_2/master/audio/MSOsynth.mp3)
+
+
 ![Morphed Sine MSO Synth](Screenshots/MSO_MorphedSineSynth.jpg)
 
 ### Keyboard Mapping Panel

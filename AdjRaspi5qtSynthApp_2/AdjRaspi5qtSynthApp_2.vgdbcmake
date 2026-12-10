@@ -225,6 +225,21 @@
                   <string>..\Screenshots\MidiMixer.jpg</string>
                   <string>..\Screenshots\MidiPlayer.jpg</string>
                   <string>..\Screenshots\PAD_InvFFT_Synth.jpg</string>
+                  <string>..\Screenshots\Raspi5Synth_2_Bottom.jpg</string>
+                  <string>..\Screenshots\Raspi5Synth_2_Top.jpg</string>
+                  <string>..\Screenshots\KeyboardMapper.jpg</string>
+                  <string>..\Screenshots\MSO_MorphedSineSynth.jpg</string>
+                  <string>..\Screenshots\REST_API_HTTPserver.jpg</string>
+                </Files>
+              </VirtualSourceFolder>
+              <VirtualSourceFolder>
+                <Name>Audio</Name>
+                <Subfolders />
+                <Files>
+                  <string>..\Audio\Hammond_WhiterShadeOffPale.mp3</string>
+                  <string>..\Audio\MSOsynth.mp3</string>
+                  <string>..\Audio\PADsynth.mp3</string>
+                  <string>..\Audio\StringsSynth.mp3</string>
                 </Files>
               </VirtualSourceFolder>
             </Subfolders>
