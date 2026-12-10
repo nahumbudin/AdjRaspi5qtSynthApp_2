@@ -1,1 +1,24 @@
 # AdjRaspi5qtSynthApp_2
+
+## Screenshots
+
+### Main Patch
+![Main Patch](Screenshots/MainPatch.jpg)
+
+### MIDI Mixer
+![MIDI Mixer](Screenshots/MidiMixer.jpg)
+
+### MIDI Player
+![MIDI Player](Screenshots/MidiPlayer.jpg)
+
+### FluidSynth
+![FluidSynth](Screenshots/FluidSynth.jpg)
+
+### Hammond Organ
+![Hammond Organ](Screenshots/HammondOrgan.jpg)
+
+### Karplus-Strong String Synth
+![Karplus-Strong String Synth](Screenshots/Karplus-Strong-StringSynth.jpg)
+
+### PAD Inverse FFT Synth
+![PAD Inverse FFT Synth](Screenshots/PAD_InvFFT_Synth.jpg)
