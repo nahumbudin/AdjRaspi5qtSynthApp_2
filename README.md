@@ -1,29 +1,29 @@
 # AdjRaspi5qtSynthApp_2
 
 ### Device
-![Device](Screenshots/Raspi5Synth_2_Top.jpg)
+![Device.](Screenshots/Raspi5Synth_2_Top.jpg)
 
 ### Assembly Top
-![Assembly Top](Screenshots/Raspi5Synth_2_Assm_Top.jpg)
+![Assembly Top.](Screenshots/Raspi5Synth_2_Assm_Top.jpg)
 
 ### Assembly Bottom
-![Assembly Bottom](Screenshots/Raspi5Synth_2_Bottom.jpg)
+![Assembly Bottom.](Screenshots/Raspi5Synth_2_Bottom.jpg)
 
 ## Screenshots
 
-### Main Patch
+### Main Patch - An uploaded collection of modules
 ![Main Patch](Screenshots/MainPatch.jpg)
 
-### Main Analog Editor
+### Main Analog Editor - Enables editing patches
 ![Main Analog Editor](Screenshots/AnalogEditor.jpg)
 
 ### MIDI Mixer
 ![MIDI Mixer](Screenshots/MidiMixer.jpg)
 
-### MIDI Player
+### MIDI Player - with Scale (Key) and Channels Utilization Analysis
 ![MIDI Player](Screenshots/MidiPlayer.jpg)
 
-### FluidSynth
+### FluidSynth - the open-source software synthesizer is integrated into the application
 ![FluidSynth](Screenshots/FluidSynth.jpg)
 
 ### Hammond Organ
@@ -32,17 +32,17 @@
 
  ![Hammond Organ](Screenshots/HammondOrgan.jpg)
 
-### Karplus-Strong String Synth
+### Karplus-Strong String Physical Modeling Synth
 [Listen to Audio Demo](https://nahumbudin.github.io/AdjRaspi5qtSynthApp_2/Audio/StringsSynth.mp3)
 
 
-![Karplus-Strong String Synth](Screenshots/Karplus-Strong-StringSynth.jpg)
+![Karplus-Strong StringSynth](Screenshots/Karplus-Strong-StringSynth.jpg)
 
-### PAD Inverse FFT Synth
+### PAD Inverse FFT Synth - Inverse FFT Synthesis of PADsynth algorithm
 [Listen to Audio Demo](https://nahumbudin.github.io/AdjRaspi5qtSynthApp_2/Audio/PADsynth.mp3)
 
 
-![PAD Inverse FFT Synth](Screenshots/PAD_InvFFT_Synth.jpg)
+![PAD Synth](Screenshots/PAD_InvFFT_Synth.jpg)
 
 ### Morphed Sine MSO Synth
 [Listen to Audio Demo](https://nahumbudin.github.io/AdjRaspi5qtSynthApp_2/Audio/MSOsynth.mp3)
