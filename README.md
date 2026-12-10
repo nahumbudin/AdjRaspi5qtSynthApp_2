@@ -1,5 +1,14 @@
 # AdjRaspi5qtSynthApp_2
 
+### Device
+![Device](Screenshots/Raspi5Synth_2_Top.jpg)
+
+### Assembly Top
+![Assembly Top](Screenshots/Raspi5Synth_2_Assm_Top.jpg)
+
+### Assembly Bottom
+![Assembly Bottom](Screenshots/Raspi5Synth_2_Bottom.jpg)
+
 ## Screenshots
 
 ### Main Patch
@@ -26,14 +35,15 @@
 ### PAD Inverse FFT Synth
 ![PAD Inverse FFT Synth](Screenshots/PAD_InvFFT_Synth.jpg)
 
+### Morphed Sine MSO Synth
+![Morphed Sine MSO Synth](Screenshots/MSO_MorphedSineSynth.jpg)
+
+### Keyboard Mapping Panel
+![Keyboard Mapping Panel](Screenshots/KeyboardMapper.jpg)
+
 ### Connections Control Panel
 ![Connections Control Panel](Screenshots/ConnectionsControl.jpg)
 
-### Device
-![Device](Screenshots/Raspi5Synth_2_Top.jpg)
+### HTTP Server Control Panel (Remote REST API Control)
+![HTTP Server Control Panel](Screenshots/REST_API_HTTPserver.jpg)
 
-### Assembly Top
-![Assembly Top](Screenshots/Raspi5Synth_2_Assm_Top.jpg)
-
-### Assembly Bottom
-![Assembly Bottom](Screenshots/Raspi5Synth_2_Assm_Bottom.jpg)
