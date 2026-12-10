@@ -177,81 +177,97 @@ Dialog_MidiMixer::Dialog_MidiMixer(QWidget *parent)
 	ui->comboBox_MixerChPanModLfo_1->blockSignals(true);
 	ui->comboBox_MixerChPanModLfo_1->addItems(string_lfos_list);
 	ui->comboBox_MixerChPanModLfo_1->setIdentifier(_MIXER_CHAN1_PAN_MOD_LFO_COMBOBOX_INDEX);
+	ui->comboBox_MixerChPanModLfo_1->setTextAlignment(Qt::AlignCenter);
 	ui->comboBox_MixerChPanModLfo_1->blockSignals(false);
 
 	ui->comboBox_MixerChPanModLfo_2->blockSignals(true);
 	ui->comboBox_MixerChPanModLfo_2->addItems(string_lfos_list);
 	ui->comboBox_MixerChPanModLfo_2->setIdentifier(_MIXER_CHAN2_PAN_MOD_LFO_COMBOBOX_INDEX);
+	ui->comboBox_MixerChPanModLfo_2->setTextAlignment(Qt::AlignCenter);
 	ui->comboBox_MixerChPanModLfo_2->blockSignals(false);
 
 	ui->comboBox_MixerChPanModLfo_3->blockSignals(true);
 	ui->comboBox_MixerChPanModLfo_3->addItems(string_lfos_list);
 	ui->comboBox_MixerChPanModLfo_3->setIdentifier(_MIXER_CHAN3_PAN_MOD_LFO_COMBOBOX_INDEX);
+	ui->comboBox_MixerChPanModLfo_3->setTextAlignment(Qt::AlignCenter);
 	ui->comboBox_MixerChPanModLfo_3->blockSignals(false);
 
 	ui->comboBox_MixerChPanModLfo_4->blockSignals(true);
 	ui->comboBox_MixerChPanModLfo_4->addItems(string_lfos_list);
 	ui->comboBox_MixerChPanModLfo_4->setIdentifier(_MIXER_CHAN4_PAN_MOD_LFO_COMBOBOX_INDEX);
+	ui->comboBox_MixerChPanModLfo_4->setTextAlignment(Qt::AlignCenter);
 	ui->comboBox_MixerChPanModLfo_4->blockSignals(false);
 
 	ui->comboBox_MixerChPanModLfo_5->blockSignals(true);
 	ui->comboBox_MixerChPanModLfo_5->addItems(string_lfos_list);
 	ui->comboBox_MixerChPanModLfo_5->setIdentifier(_MIXER_CHAN5_PAN_MOD_LFO_COMBOBOX_INDEX);
+	ui->comboBox_MixerChPanModLfo_5->setTextAlignment(Qt::AlignCenter);
 	ui->comboBox_MixerChPanModLfo_5->blockSignals(false);
 
 	ui->comboBox_MixerChPanModLfo_6->blockSignals(true);
 	ui->comboBox_MixerChPanModLfo_6->addItems(string_lfos_list);
 	ui->comboBox_MixerChPanModLfo_6->setIdentifier(_MIXER_CHAN6_PAN_MOD_LFO_COMBOBOX_INDEX);
+	ui->comboBox_MixerChPanModLfo_6->setTextAlignment(Qt::AlignCenter);
 	ui->comboBox_MixerChPanModLfo_6->blockSignals(false);
 
 	ui->comboBox_MixerChPanModLfo_7->blockSignals(true);
 	ui->comboBox_MixerChPanModLfo_7->addItems(string_lfos_list);
 	ui->comboBox_MixerChPanModLfo_7->setIdentifier(_MIXER_CHAN7_PAN_MOD_LFO_COMBOBOX_INDEX);
+	ui->comboBox_MixerChPanModLfo_7->setTextAlignment(Qt::AlignCenter);
 	ui->comboBox_MixerChPanModLfo_7->blockSignals(false);
 
 	ui->comboBox_MixerChPanModLfo_8->blockSignals(true);
 	ui->comboBox_MixerChPanModLfo_8->addItems(string_lfos_list);
 	ui->comboBox_MixerChPanModLfo_8->setIdentifier(_MIXER_CHAN8_PAN_MOD_LFO_COMBOBOX_INDEX);
+	ui->comboBox_MixerChPanModLfo_8->setTextAlignment(Qt::AlignCenter);
 	ui->comboBox_MixerChPanModLfo_8->blockSignals(false);
 
 	ui->comboBox_MixerChPanModLfo_9->blockSignals(true);
 	ui->comboBox_MixerChPanModLfo_9->addItems(string_lfos_list);
 	ui->comboBox_MixerChPanModLfo_9->setIdentifier(_MIXER_CHAN9_PAN_MOD_LFO_COMBOBOX_INDEX);
+	ui->comboBox_MixerChPanModLfo_9->setTextAlignment(Qt::AlignCenter);
 	ui->comboBox_MixerChPanModLfo_9->blockSignals(false);
 
 	ui->comboBox_MixerChPanModLfo_10->blockSignals(true);
 	ui->comboBox_MixerChPanModLfo_10->addItems(string_lfos_list);
 	ui->comboBox_MixerChPanModLfo_10->setIdentifier(_MIXER_CHAN10_PAN_MOD_LFO_COMBOBOX_INDEX);
+	ui->comboBox_MixerChPanModLfo_10->setTextAlignment(Qt::AlignCenter);
 	ui->comboBox_MixerChPanModLfo_10->blockSignals(false);
 
 	ui->comboBox_MixerChPanModLfo_11->blockSignals(true);
 	ui->comboBox_MixerChPanModLfo_11->addItems(string_lfos_list);
 	ui->comboBox_MixerChPanModLfo_11->setIdentifier(_MIXER_CHAN11_PAN_MOD_LFO_COMBOBOX_INDEX);
+	ui->comboBox_MixerChPanModLfo_11->setTextAlignment(Qt::AlignCenter);
 	ui->comboBox_MixerChPanModLfo_11->blockSignals(false);
 
 	ui->comboBox_MixerChPanModLfo_12->blockSignals(true);
 	ui->comboBox_MixerChPanModLfo_12->addItems(string_lfos_list);
 	ui->comboBox_MixerChPanModLfo_12->setIdentifier(_MIXER_CHAN12_PAN_MOD_LFO_COMBOBOX_INDEX);
+	ui->comboBox_MixerChPanModLfo_12->setTextAlignment(Qt::AlignCenter);
 	ui->comboBox_MixerChPanModLfo_12->blockSignals(false);
 
 	ui->comboBox_MixerChPanModLfo_13->blockSignals(true);
 	ui->comboBox_MixerChPanModLfo_13->addItems(string_lfos_list);
 	ui->comboBox_MixerChPanModLfo_13->setIdentifier(_MIXER_CHAN13_PAN_MOD_LFO_COMBOBOX_INDEX);
+	ui->comboBox_MixerChPanModLfo_13->setTextAlignment(Qt::AlignCenter);
 	ui->comboBox_MixerChPanModLfo_13->blockSignals(false);
 
 	ui->comboBox_MixerChPanModLfo_14->blockSignals(true);
 	ui->comboBox_MixerChPanModLfo_14->addItems(string_lfos_list);
 	ui->comboBox_MixerChPanModLfo_14->setIdentifier(_MIXER_CHAN14_PAN_MOD_LFO_COMBOBOX_INDEX);
+	ui->comboBox_MixerChPanModLfo_14->setTextAlignment(Qt::AlignCenter);
 	ui->comboBox_MixerChPanModLfo_14->blockSignals(false);
 
 	ui->comboBox_MixerChPanModLfo_15->blockSignals(true);
 	ui->comboBox_MixerChPanModLfo_15->addItems(string_lfos_list);
 	ui->comboBox_MixerChPanModLfo_15->setIdentifier(_MIXER_CHAN15_PAN_MOD_LFO_COMBOBOX_INDEX);
+	ui->comboBox_MixerChPanModLfo_15->setTextAlignment(Qt::AlignCenter);
 	ui->comboBox_MixerChPanModLfo_15->blockSignals(false);
 
 	ui->comboBox_MixerChPanModLfo_16->blockSignals(true);
 	ui->comboBox_MixerChPanModLfo_16->addItems(string_lfos_list);
 	ui->comboBox_MixerChPanModLfo_16->setIdentifier(_MIXER_CHAN16_PAN_MOD_LFO_COMBOBOX_INDEX);
+	ui->comboBox_MixerChPanModLfo_16->setTextAlignment(Qt::AlignCenter);
 	ui->comboBox_MixerChPanModLfo_16->blockSignals(false);
 
 	dials_pan[0] = ui->dial_MixerChPan_1;

@@ -214,6 +214,19 @@
                 </Files>
                 <RelatedFilterName>Header Files</RelatedFilterName>
               </VirtualSourceFolder>
+              <VirtualSourceFolder>
+                <Name>Screenshots</Name>
+                <Subfolders />
+                <Files>
+                  <string>..\Screenshots\FluidSynth.jpg</string>
+                  <string>..\Screenshots\HammondOrgan.jpg</string>
+                  <string>..\Screenshots\Karplus-Strong-StringSynth.jpg</string>
+                  <string>..\Screenshots\MainPatch.jpg</string>
+                  <string>..\Screenshots\MidiMixer.jpg</string>
+                  <string>..\Screenshots\MidiPlayer.jpg</string>
+                  <string>..\Screenshots\PAD_InvFFT_Synth.jpg</string>
+                </Files>
+              </VirtualSourceFolder>
             </Subfolders>
             <Files />
           </RootVirtualSourceFolder>
