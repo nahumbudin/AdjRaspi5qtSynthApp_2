@@ -5,6 +5,9 @@
 ### Main Patch
 ![Main Patch](Screenshots/MainPatch.jpg)
 
+### Main Analog Editor
+![Main Analog Editor](Screenshots/AnalogEditor.jpg)
+
 ### MIDI Mixer
 ![MIDI Mixer](Screenshots/MidiMixer.jpg)
 
@@ -22,3 +25,6 @@
 
 ### PAD Inverse FFT Synth
 ![PAD Inverse FFT Synth](Screenshots/PAD_InvFFT_Synth.jpg)
+
+### Connections Control Panel
+![Connections Control Panel](Screenshots/ConnectionsControl.jpg)
