@@ -33,7 +33,7 @@
 ![Device](Screenshots/Raspi5Synth_2_Top.jpg)
 
 ### Assembly Top
-![Assembly Top](Screenshots/Raspi5Synth_Assm_Top.jpg)
+![Assembly Top](Screenshots/Raspi5Synth_2_Assm_Top.jpg)
 
 ### Assembly Bottom
-![Assembly Bottom](Screenshots/Raspi5Synth_Assm_Bottom.jpg)
+![Assembly Bottom](Screenshots/Raspi5Synth_2_Assm_Bottom.jpg)
