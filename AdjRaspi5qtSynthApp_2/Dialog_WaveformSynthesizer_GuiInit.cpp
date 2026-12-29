@@ -15,6 +15,11 @@
 
 void Dialog_WaveformSynthesizer::init_gui_elements()
 {
+	std::array<int, 9> values;
+
+	values[0] = _WAVEFORM_SYNTH_EVENT;
+	values[1] = _HAMMOND_SUB_MODULE_OSC_EVENT;
+	
 	// LFOs modes strings
 	if (string_lfo_modes.size() == 0)
 	{
