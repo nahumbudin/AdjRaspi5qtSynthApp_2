@@ -47,6 +47,7 @@ class Dialog_AnalogReverb : public QDialog
 	virtual void update_gui(); // Called by a Timer
 	void closeEvent(QCloseEvent *event);
 	void showEvent(QShowEvent *event);
+	void hideEvent(QHideEvent *event);
 
   protected slots:
 

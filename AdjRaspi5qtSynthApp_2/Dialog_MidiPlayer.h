@@ -50,6 +50,7 @@ public slots :
 	virtual void timerEvent(); // Called by a Timer
 	void closeEvent(QCloseEvent *event);
 	void showEvent(QShowEvent *event);
+	void hideEvent(QHideEvent *event);
 	void moveEvent(QMoveEvent *event);
 	bool event(QEvent *event);
 	

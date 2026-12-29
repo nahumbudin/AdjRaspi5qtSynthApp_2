@@ -445,6 +445,24 @@ void GuiNavigator::unregister_dialog(QWidget *dialog)
 	}
 }
 
+void GuiNavigator::deactivate_dialog(QWidget *dialog)
+{
+	int index = find_dialog_index(dialog);
+	if (index < 0 || index != current_dialog_index)
+		return;
+
+	for (int step = 1; step < dialogs.count(); ++step)
+	{
+		int i = (index - step + dialogs.count()) % dialogs.count();
+		if (dialogs[i].dialog->isVisible())
+		{
+			current_dialog_index = i;
+			break;
+		}
+	}
+	update_info_panel();
+}
+
 void GuiNavigator::update_dialog_frames(QWidget *dialog, int tab_index, const QList<QString> &frame_names)
 {
 	int index = find_dialog_index(dialog);
@@ -501,7 +519,7 @@ void GuiNavigator::update_all_dialog_frames(QWidget *dialog, const QMap<int, QLi
 
 void GuiNavigator::cycle_dialog_next()
 {
-	cleanup_invisible_dialogs();
+	////cleanup_invisible_dialogs();
 
 	if (dialogs.isEmpty())
 	{
@@ -510,7 +528,13 @@ void GuiNavigator::cycle_dialog_next()
 	}
 
 	// Move to next dialog (with wrap-around)
-	current_dialog_index = (current_dialog_index + 1) % dialogs.count();
+	////current_dialog_index = (current_dialog_index + 1) % dialogs.count();
+	for (int step = 0; step < dialogs.count(); ++step)
+	{
+		current_dialog_index = (current_dialog_index + 1) % dialogs.count();
+		if (dialogs[current_dialog_index].dialog->isVisible())
+			break;
+	}
 
 	DialogInfo &current = dialogs[current_dialog_index];
 	current.current_frame_index = 0; // Reset frame index when switching dialogs
@@ -526,7 +550,7 @@ void GuiNavigator::cycle_dialog_next()
 
 void GuiNavigator::cycle_dialog_previous()
 {
-	cleanup_invisible_dialogs();
+	////cleanup_invisible_dialogs();
 
 	if (dialogs.isEmpty())
 	{
@@ -535,7 +559,13 @@ void GuiNavigator::cycle_dialog_previous()
 	}
 
 	// Move to previous dialog (with wrap-around)
-	current_dialog_index = (current_dialog_index - 1 + dialogs.count()) % dialogs.count();
+	////current_dialog_index = (current_dialog_index - 1 + dialogs.count()) % dialogs.count();
+	for (int step = 0; step < dialogs.count(); ++step)
+	{
+		current_dialog_index = (current_dialog_index - 1 + dialogs.count()) % dialogs.count();
+		if (dialogs[current_dialog_index].dialog->isVisible())
+			break;
+	}
 
 	DialogInfo &current = dialogs[current_dialog_index];
 	current.current_frame_index = 0; // Reset frame index when switching dialogs

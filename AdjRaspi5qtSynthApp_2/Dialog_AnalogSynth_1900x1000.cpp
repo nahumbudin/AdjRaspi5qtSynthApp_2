@@ -643,7 +643,7 @@ void Dialog_AnalogSynth_1900x1000::closeEvent(QCloseEvent *event)
 	MainWindow::get_instance()->sketches_menu->setDisabled(true);
 
 	// Unregister from GuiNavigator
-	GuiNavigator::get_instance()->unregister_dialog(this);
+	//GuiNavigator::get_instance()->unregister_dialog(this);
 
 	// Unregister callback when hiding
 	mod_synth_register_callback_analog_selective_update(NULL);
@@ -691,6 +691,14 @@ void Dialog_AnalogSynth_1900x1000::showEvent(QShowEvent *event)
 
 	mod_synth_register_callback_analog_selective_update(
 		&analog_synth_selective_update_callback_wrapper);
+
+	GuiNavigator::get_instance()->focus_on_dialog(this);
+}
+
+void Dialog_AnalogSynth_1900x1000::hideEvent(QHideEvent *event)
+{
+	QDialog::hideEvent(event);
+	GuiNavigator::get_instance()->deactivate_dialog(this);
 }
 
 void Dialog_AnalogSynth_1900x1000::set_analog_synth_general_signals_connections()

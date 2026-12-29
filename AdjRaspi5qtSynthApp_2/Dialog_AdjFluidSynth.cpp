@@ -346,7 +346,7 @@ void Dialog_AdjFluidSynth::closeEvent(QCloseEvent *event)
 	mod_synth_register_callback_control_box_event_update_ui(NULL);
 
 	// Unregister from GuiNavigator
-	GuiNavigator::get_instance()->unregister_dialog(this);
+	//GuiNavigator::get_instance()->unregister_dialog(this);
 
 	hide();
 }
@@ -358,6 +358,14 @@ void Dialog_AdjFluidSynth::showEvent(QShowEvent *event)
 	// Re-register callbacks when showing
 	mod_synth_fluid_synth_register_ui_update_callback(&fluid_update_ui_callback_wrapper);
 	mod_synth_register_callback_control_box_event_update_ui(&fluid_control_box_event_update_ui_callback_wrapper);
+
+	GuiNavigator::get_instance()->focus_on_dialog(this);
+}
+
+void Dialog_AdjFluidSynth::hideEvent(QHideEvent *event)
+{
+	QDialog::hideEvent(event);
+	GuiNavigator::get_instance()->deactivate_dialog(this);
 }
 
 void Dialog_AdjFluidSynth::handle_control_box_event(int evnt, uint16_t val)

@@ -604,7 +604,7 @@ void Dialog_MSOsynthesizer::closeEvent(QCloseEvent *event)
 	mod_synth_register_callback_control_box_event_update_ui(NULL);
 
 	// Unregister from GuiNavigator
-	GuiNavigator::get_instance()->unregister_dialog(this);
+	////GuiNavigator::get_instance()->unregister_dialog(this);
 
 	// Hide instead of accept (which could trigger deletion)
 	event->ignore(); // Don't accept the close event
@@ -619,6 +619,14 @@ void Dialog_MSOsynthesizer::showEvent(QShowEvent *event)
 	// Re-register callback when showing
 	mod_synth_register_callback_control_box_event_update_ui(
 		&mso_synthesizer_control_box_event_update_ui_callback_wrapper);
+
+	GuiNavigator::get_instance()->focus_on_dialog(this);
+}
+
+void Dialog_MSOsynthesizer::hideEvent(QHideEvent *event)
+{
+	QDialog::hideEvent(event);
+	GuiNavigator::get_instance()->deactivate_dialog(this);
 }
 
 void Dialog_MSOsynthesizer::on_dialog_close()

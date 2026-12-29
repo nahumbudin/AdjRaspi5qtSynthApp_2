@@ -1,20 +1,21 @@
 /**
  *	@file		InstrumentPannel.cpp
  *	@author		Nahum Budin
- *	@date		27-Jan-2026
- *	@version	1.2
- *				1. Cleaned up - removed all old GuiNavigator references
- *				2. Simplified dialog opening logic
+ *	@date		15-Dec-2026
+ *	@version	1.3
+ *					1. Added Waveform Synthesizer instrument to the main window.
  *
- *	@brief		Handles a single instrument panel
- */
-
-/**
- *	@file		InstrumentPannel.cpp
- *	@author		Nahum Budin
- *	@date		27-Jan-2026
- *	@version	1.2
- *				Fixed circular dependency - explicit dialog opening methods
+ *	History:
+ *				Version 1.2 27-Jan-2026
+ *					1. Cleaned up - removed all old GuiNavigator references
+ *					2. Simplified dialog opening logic
+ *				Version 1.1	22-Sep-2025
+ *					1. Renaming file from ModulePannel to InstrumentPannel
+ *					2. Refactoring rename modules to instruments
+ *					3. Added 3 pannel states: idle, hover and selected (GitHub Copilot assistance)
+ *				Version	1.0	8-May-2024	Initial
+ *
+ *	@brief		Handles a single Instrument pannel.
  */
 
 #include "filesystem"
@@ -33,6 +34,7 @@
 #include "Dialog_StringSynthesizer.h"
 #include "Dialog_PADsynthesizer.h"
 #include "Dialog_MSOsynthesizer.h"
+#include "Dialog_WaveformSynthesizer.h"
 #include "MainWindow.h"
 #include "CustomFileDialog.h"
 
@@ -90,6 +92,7 @@ InstrumentPannel::InstrumentPannel(QWidget *parent,
 	dialog_string_synthesizer = nullptr;
 	dialog_pad_synthesizer = nullptr;
 	dialog_mso_synthesizer = nullptr;
+	dialog_waveform_synthesizer = nullptr;
 	dialog_keyboard_mapper = nullptr;
 
 	// Connect signals
@@ -383,6 +386,10 @@ void InstrumentPannel::on_instrument_open_clicked()
 	{
 		open_mso_synthesizer_dialog();
 	}
+	else if (instrument_name == _INSTRUMENT_NAME_WAVEFORM_SYNTH_STR_KEY)
+	{
+		open_waveform_synthesizer_dialog();
+	}
 	else if (instrument_name == _INSTRUMENT_NAME_KEYBOARD_MAPPER_STR_KEY)
 	{
 		open_keyboard_mapper_dialog();
@@ -643,6 +650,21 @@ void InstrumentPannel::open_mso_synthesizer_dialog()
 	dialog_mso_synthesizer->show();
 	dialog_mso_synthesizer->raise();
 	dialog_mso_synthesizer->activateWindow();
+}
+
+void InstrumentPannel::open_waveform_synthesizer_dialog()
+{
+	if (dialog_waveform_synthesizer == nullptr)
+	{
+		dialog_waveform_synthesizer = Dialog_WaveformSynthesizer::get_instance(nullptr);
+		MainWindow::get_instance()->window_manager->register_dialog(dialog_waveform_synthesizer, "Waveform Synthesizer");
+		connect(dialog_waveform_synthesizer, &QObject::destroyed, [this]() {
+			MainWindow::get_instance()->window_manager->unregister_dialog(dialog_waveform_synthesizer);
+		});
+	}
+	dialog_waveform_synthesizer->show();
+	dialog_waveform_synthesizer->raise();
+	dialog_waveform_synthesizer->activateWindow();
 }
 
 void InstrumentPannel::open_keyboard_mapper_dialog()

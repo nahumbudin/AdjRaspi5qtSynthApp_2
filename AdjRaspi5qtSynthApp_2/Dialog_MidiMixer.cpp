@@ -834,7 +834,7 @@ void Dialog_MidiMixer::closeEvent(QCloseEvent *event)
 	mod_synth_register_midi_mixer_channel_static_volume_update_callback(NULL);
 
 	// Unregister from GuiNavigator
-	GuiNavigator::get_instance()->unregister_dialog(this);
+	////GuiNavigator::get_instance()->unregister_dialog(this);
 	
 	hide();
 }
@@ -858,6 +858,14 @@ void Dialog_MidiMixer::showEvent(QShowEvent *event)
 		&midi_mixer_update_channels_pans_mod_lfo_level_ui_update_callback_wrapper);
 	mod_synth_register_midi_mixer_channel_static_volume_update_callback(
 		&midi_mixer_update_channels_static_levels_ui_update_callback_wrapper);
+
+	GuiNavigator::get_instance()->focus_on_dialog(this);
+}
+
+void Dialog_MidiMixer::hideEvent(QHideEvent *event)
+{
+	QDialog::hideEvent(event);
+	GuiNavigator::get_instance()->deactivate_dialog(this);
 }
 
 void Dialog_MidiMixer::init_active_lfo_widget()

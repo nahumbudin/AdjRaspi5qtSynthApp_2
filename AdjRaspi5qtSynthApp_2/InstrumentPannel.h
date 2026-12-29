@@ -1,15 +1,19 @@
 /**
  *	@file		InstrumentPannel.h
- *	Pannel.h
  *	@author		Nahum Budin
- *	@date		22-Sep-2025
- *	@version	1.1
- *			1. Renaming file from ModulePannel to InstrumentPannel
- *			2. Refactoring rename modules to instruments
- *			3. Added 3 pannel states: idle, hover and selected (GitHub Copilot assistance)
+ *	@date		15-Dec-2026
+ *	@version	1.3
+ *					1. Added Waveform Synthesizer instrument to the main window.
  *
  *	History:
- *			Version	1.0		8-May-2024	Initial
+ *				Version 1.2 27-Jan-2026
+ *					1. Cleaned up - removed all old GuiNavigator references
+ *					2. Simplified dialog opening logic
+ *				Version 1.1	22-Sep-2025
+ *					1. Renaming file from ModulePannel to InstrumentPannel
+ *					2. Refactoring rename modules to instruments
+ *					3. Added 3 pannel states: idle, hover and selected (GitHub Copilot assistance)
+ *				Version	1.0	8-May-2024	Initial
  *
  *	@brief		Handles a single Instrument pannel.
  */
@@ -36,6 +40,7 @@ class Dialog_HammondOrgan;
 class Dialog_StringSynthesizer;
 class Dialog_PADsynthesizer;
 class Dialog_MSOsynthesizer;
+class Dialog_WaveformSynthesizer;
 class MainWindow;
 
 namespace Ui
@@ -117,10 +122,11 @@ class InstrumentPannel : public QFrame
 	void open_string_synthesizer_dialog();
 	void open_pad_synthesizer_dialog();
 	void open_mso_synthesizer_dialog();
+	void open_waveform_synthesizer_dialog();
 	void open_keyboard_mapper_dialog();
 
 	void open_synth_patch_preset_dialog(int preset_index);
-
+	
 	PannelState current_state;
 
 	func_ptr_void_en_instruments_ids_t_t close_callback_ptr;
@@ -132,6 +138,7 @@ class InstrumentPannel : public QFrame
 	Dialog_StringSynthesizer *dialog_string_synthesizer;
 	Dialog_PADsynthesizer *dialog_pad_synthesizer;
 	Dialog_MSOsynthesizer *dialog_mso_synthesizer;
+	Dialog_WaveformSynthesizer *dialog_waveform_synthesizer;
 
 	Dialog_MidiPlayer *dialog_adj_midi_player;
 	Dialog_MidiMixer *dialog_midi_mixer;

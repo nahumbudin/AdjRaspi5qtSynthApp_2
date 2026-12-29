@@ -366,7 +366,7 @@ void Dialog_MidiPlayer::closeEvent(QCloseEvent *event)
 	mod_synth_register_callback_control_box_event_update_ui(NULL);
 
 	// Unregister from GuiNavigator
-	GuiNavigator::get_instance()->unregister_dialog(this);
+	//GuiNavigator::get_instance()->unregister_dialog(this);
 	
 	hide();
 
@@ -383,6 +383,14 @@ void Dialog_MidiPlayer::showEvent(QShowEvent *event)
 	mod_synth_register_midi_player_song_playing_time_update_callback(&update_ui_song_playing_time);
 	mod_synth_register_midi_player_song_remaining_playing_time_update_callback(&update_ui_song_remaining_playing_time);
 	mod_synth_register_callback_control_box_event_update_ui(&midi_player_control_box_event_update_ui_callback_wrapper);
+
+	GuiNavigator::get_instance()->focus_on_dialog(this);
+}
+
+void Dialog_MidiPlayer::hideEvent(QHideEvent *event)
+{
+	QDialog::hideEvent(event);
+	GuiNavigator::get_instance()->deactivate_dialog(this);
 }
 
 void Dialog_MidiPlayer::moveEvent(QMoveEvent *event) {

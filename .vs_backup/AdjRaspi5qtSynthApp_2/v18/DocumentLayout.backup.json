@@ -1,0 +1,398 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "I:\\Workspace\\RaspberryPi5\\VS_VGDB\\AdjRaspi5qtSynth_2\\AdjRaspi5qtSynthApp_2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9CDCA16F-2B48-4107-8815-D76C95869EB4}|AdjRaspi5qtSynthApp_2\\AdjRaspi5qtSynthApp_2.vgdbcmake|I:\\Workspace\\RaspberryPi5\\VS_VGDB\\AdjRaspi5qtSynth_2\\AdjRaspi5qtSynthApp_2\\AdjRaspi5qtSynthApp_2\\CMakeLists.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{9CDCA16F-2B48-4107-8815-D76C95869EB4}|AdjRaspi5qtSynthApp_2\\AdjRaspi5qtSynthApp_2.vgdbcmake|solutionrelative:AdjRaspi5qtSynthApp_2\\CMakeLists.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CDCA16F-2B48-4107-8815-D76C95869EB4}|AdjRaspi5qtSynthApp_2\\AdjRaspi5qtSynthApp_2.vgdbcmake|I:\\Workspace\\RaspberryPi5\\VS_VGDB\\AdjRaspi5qtSynth_2\\AdjRaspi5qtSynthApp_2\\AdjRaspi5qtSynthApp_2\\Dialog_WaveformSynthesizer.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{9CDCA16F-2B48-4107-8815-D76C95869EB4}|AdjRaspi5qtSynthApp_2\\AdjRaspi5qtSynthApp_2.vgdbcmake|solutionrelative:AdjRaspi5qtSynthApp_2\\Dialog_WaveformSynthesizer.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CDCA16F-2B48-4107-8815-D76C95869EB4}|AdjRaspi5qtSynthApp_2\\AdjRaspi5qtSynthApp_2.vgdbcmake|I:\\Workspace\\RaspberryPi5\\VS_VGDB\\AdjRaspi5qtSynth_2\\AdjRaspi5qtSynthApp_2\\AdjRaspi5qtSynthApp_2\\Dialog_PADsynthesizer.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{9CDCA16F-2B48-4107-8815-D76C95869EB4}|AdjRaspi5qtSynthApp_2\\AdjRaspi5qtSynthApp_2.vgdbcmake|solutionrelative:AdjRaspi5qtSynthApp_2\\Dialog_PADsynthesizer.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CDCA16F-2B48-4107-8815-D76C95869EB4}|AdjRaspi5qtSynthApp_2\\AdjRaspi5qtSynthApp_2.vgdbcmake|I:\\Workspace\\RaspberryPi5\\VS_VGDB\\AdjRaspi5qtSynth_2\\AdjRaspi5qtSynthApp_2\\AdjRaspi5qtSynthApp_2\\Dialog_AnalogSynth_1900x1000.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{9CDCA16F-2B48-4107-8815-D76C95869EB4}|AdjRaspi5qtSynthApp_2\\AdjRaspi5qtSynthApp_2.vgdbcmake|solutionrelative:AdjRaspi5qtSynthApp_2\\Dialog_AnalogSynth_1900x1000.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CDCA16F-2B48-4107-8815-D76C95869EB4}|AdjRaspi5qtSynthApp_2\\AdjRaspi5qtSynthApp_2.vgdbcmake|I:\\Workspace\\RaspberryPi5\\VS_VGDB\\AdjRaspi5qtSynth_2\\AdjRaspi5qtSynthApp_2\\AdjRaspi5qtSynthApp_2\\Dialog_WaveformSynthesizer.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{9CDCA16F-2B48-4107-8815-D76C95869EB4}|AdjRaspi5qtSynthApp_2\\AdjRaspi5qtSynthApp_2.vgdbcmake|solutionrelative:AdjRaspi5qtSynthApp_2\\Dialog_WaveformSynthesizer.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CDCA16F-2B48-4107-8815-D76C95869EB4}|AdjRaspi5qtSynthApp_2\\AdjRaspi5qtSynthApp_2.vgdbcmake|I:\\Workspace\\RaspberryPi5\\VS_VGDB\\AdjRaspi5qtSynth_2\\AdjRaspi5qtSynthApp_2\\AdjRaspi5qtSynthApp_2\\Dialog_PADsynthesizer.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{9CDCA16F-2B48-4107-8815-D76C95869EB4}|AdjRaspi5qtSynthApp_2\\AdjRaspi5qtSynthApp_2.vgdbcmake|solutionrelative:AdjRaspi5qtSynthApp_2\\Dialog_PADsynthesizer.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CDCA16F-2B48-4107-8815-D76C95869EB4}|AdjRaspi5qtSynthApp_2\\AdjRaspi5qtSynthApp_2.vgdbcmake|I:\\Workspace\\RaspberryPi5\\VS_VGDB\\AdjRaspi5qtSynth_2\\AdjRaspi5qtSynthApp_2\\AdjRaspi5qtSynthApp_2\\Dialog_AnalogSynth_1900x1000.h||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{9CDCA16F-2B48-4107-8815-D76C95869EB4}|AdjRaspi5qtSynthApp_2\\AdjRaspi5qtSynthApp_2.vgdbcmake|solutionrelative:AdjRaspi5qtSynthApp_2\\Dialog_AnalogSynth_1900x1000.h||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CDCA16F-2B48-4107-8815-D76C95869EB4}|AdjRaspi5qtSynthApp_2\\AdjRaspi5qtSynthApp_2.vgdbcmake|I:\\Workspace\\RaspberryPi5\\VS_VGDB\\AdjRaspi5qtSynth_2\\libAdjRaspi5Synth2\\Instrument\\instrumentsManager.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CDCA16F-2B48-4107-8815-D76C95869EB4}|AdjRaspi5qtSynthApp_2\\AdjRaspi5qtSynthApp_2.vgdbcmake|I:\\Workspace\\RaspberryPi5\\VS_VGDB\\AdjRaspi5qtSynth_2\\libAdjRaspi5Synth2\\Patches\\patches.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CDCA16F-2B48-4107-8815-D76C95869EB4}|AdjRaspi5qtSynthApp_2\\AdjRaspi5qtSynthApp_2.vgdbcmake|I:\\Workspace\\RaspberryPi5\\VS_VGDB\\AdjRaspi5qtSynth_2\\libAdjRaspi5Synth2\\LibAPI\\synthesizer.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CDCA16F-2B48-4107-8815-D76C95869EB4}|AdjRaspi5qtSynthApp_2\\AdjRaspi5qtSynthApp_2.vgdbcmake|I:\\Workspace\\RaspberryPi5\\VS_VGDB\\AdjRaspi5qtSynth_2\\libAdjRaspi5Synth2\\LibAPI\\hammondOrgan.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CDCA16F-2B48-4107-8815-D76C95869EB4}|AdjRaspi5qtSynthApp_2\\AdjRaspi5qtSynthApp_2.vgdbcmake|I:\\Workspace\\RaspberryPi5\\VS_VGDB\\AdjRaspi5qtSynth_2\\AdjRaspi5qtSynthApp_2\\AdjRaspi5qtSynthApp_2\\MainWindow.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{9CDCA16F-2B48-4107-8815-D76C95869EB4}|AdjRaspi5qtSynthApp_2\\AdjRaspi5qtSynthApp_2.vgdbcmake|solutionrelative:AdjRaspi5qtSynthApp_2\\MainWindow.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CDCA16F-2B48-4107-8815-D76C95869EB4}|AdjRaspi5qtSynthApp_2\\AdjRaspi5qtSynthApp_2.vgdbcmake|I:\\Workspace\\RaspberryPi5\\VS_VGDB\\AdjRaspi5qtSynth_2\\AdjRaspi5qtSynthApp_2\\AdjRaspi5qtSynthApp_2\\WidgetsSelection.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{9CDCA16F-2B48-4107-8815-D76C95869EB4}|AdjRaspi5qtSynthApp_2\\AdjRaspi5qtSynthApp_2.vgdbcmake|solutionrelative:AdjRaspi5qtSynthApp_2\\WidgetsSelection.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CDCA16F-2B48-4107-8815-D76C95869EB4}|AdjRaspi5qtSynthApp_2\\AdjRaspi5qtSynthApp_2.vgdbcmake|I:\\Workspace\\RaspberryPi5\\VS_VGDB\\AdjRaspi5qtSynth_2\\AdjRaspi5qtSynthApp_2\\AdjRaspi5qtSynthApp_2\\InitDictionaries.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{9CDCA16F-2B48-4107-8815-D76C95869EB4}|AdjRaspi5qtSynthApp_2\\AdjRaspi5qtSynthApp_2.vgdbcmake|solutionrelative:AdjRaspi5qtSynthApp_2\\InitDictionaries.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CDCA16F-2B48-4107-8815-D76C95869EB4}|AdjRaspi5qtSynthApp_2\\AdjRaspi5qtSynthApp_2.vgdbcmake|I:\\Workspace\\RaspberryPi5\\VS_VGDB\\AdjRaspi5qtSynth_2\\AdjRaspi5qtSynthApp_2\\AdjRaspi5qtSynthApp_2\\Dialog_HammondOrgan.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{9CDCA16F-2B48-4107-8815-D76C95869EB4}|AdjRaspi5qtSynthApp_2\\AdjRaspi5qtSynthApp_2.vgdbcmake|solutionrelative:AdjRaspi5qtSynthApp_2\\Dialog_HammondOrgan.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CDCA16F-2B48-4107-8815-D76C95869EB4}|AdjRaspi5qtSynthApp_2\\AdjRaspi5qtSynthApp_2.vgdbcmake|I:\\Workspace\\RaspberryPi5\\VS_VGDB\\AdjRaspi5qtSynth_2\\AdjRaspi5qtSynthApp_2\\AdjRaspi5qtSynthApp_2\\Dialog_MidiMixer_GuiEvents.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{9CDCA16F-2B48-4107-8815-D76C95869EB4}|AdjRaspi5qtSynthApp_2\\AdjRaspi5qtSynthApp_2.vgdbcmake|solutionrelative:AdjRaspi5qtSynthApp_2\\Dialog_MidiMixer_GuiEvents.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CDCA16F-2B48-4107-8815-D76C95869EB4}|AdjRaspi5qtSynthApp_2\\AdjRaspi5qtSynthApp_2.vgdbcmake|I:\\Workspace\\RaspberryPi5\\VS_VGDB\\AdjRaspi5qtSynth_2\\AdjRaspi5qtSynthApp_2\\AdjRaspi5qtSynthApp_2\\Dialog_MidiMixer.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{9CDCA16F-2B48-4107-8815-D76C95869EB4}|AdjRaspi5qtSynthApp_2\\AdjRaspi5qtSynthApp_2.vgdbcmake|solutionrelative:AdjRaspi5qtSynthApp_2\\Dialog_MidiMixer.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CDCA16F-2B48-4107-8815-D76C95869EB4}|AdjRaspi5qtSynthApp_2\\AdjRaspi5qtSynthApp_2.vgdbcmake|I:\\Workspace\\RaspberryPi5\\VS_VGDB\\AdjRaspi5qtSynth_2\\libAdjRaspi5Synth2\\libAdjRaspi5Synth2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CDCA16F-2B48-4107-8815-D76C95869EB4}|AdjRaspi5qtSynthApp_2\\AdjRaspi5qtSynthApp_2.vgdbcmake|I:\\Workspace\\RaspberryPi5\\VS_VGDB\\AdjRaspi5qtSynth_2\\libAdjRaspi5Synth2\\Instrument\\instrumentHammondOrgan.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CDCA16F-2B48-4107-8815-D76C95869EB4}|AdjRaspi5qtSynthApp_2\\AdjRaspi5qtSynthApp_2.vgdbcmake|I:\\Workspace\\RaspberryPi5\\VS_VGDB\\AdjRaspi5qtSynth_2\\libAdjRaspi5Synth2\\HTTP\\HttpBridge_IntParamsDispatcher.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CDCA16F-2B48-4107-8815-D76C95869EB4}|AdjRaspi5qtSynthApp_2\\AdjRaspi5qtSynthApp_2.vgdbcmake|I:\\Workspace\\RaspberryPi5\\VS_VGDB\\AdjRaspi5qtSynth_2\\libAdjRaspi5Synth2\\Instrument\\hammondOrganPresets.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Dialog_WaveformSynthesizer.cpp",
+              "DocumentMoniker": "I:\\Workspace\\RaspberryPi5\\VS_VGDB\\AdjRaspi5qtSynth_2\\AdjRaspi5qtSynthApp_2\\AdjRaspi5qtSynthApp_2\\Dialog_WaveformSynthesizer.cpp",
+              "RelativeDocumentMoniker": "AdjRaspi5qtSynthApp_2\\Dialog_WaveformSynthesizer.cpp",
+              "ToolTip": "I:\\Workspace\\RaspberryPi5\\VS_VGDB\\AdjRaspi5qtSynth_2\\AdjRaspi5qtSynthApp_2\\AdjRaspi5qtSynthApp_2\\Dialog_WaveformSynthesizer.cpp",
+              "RelativeToolTip": "AdjRaspi5qtSynthApp_2\\Dialog_WaveformSynthesizer.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-12T10:19:26.558Z",
+              "EditorCaption": "",
+              "OwnerCaption": "Dialog_WaveformSynthesizer.cpp"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Dialog_PADsynthesizer.cpp",
+              "DocumentMoniker": "I:\\Workspace\\RaspberryPi5\\VS_VGDB\\AdjRaspi5qtSynth_2\\AdjRaspi5qtSynthApp_2\\AdjRaspi5qtSynthApp_2\\Dialog_PADsynthesizer.cpp",
+              "RelativeDocumentMoniker": "AdjRaspi5qtSynthApp_2\\Dialog_PADsynthesizer.cpp",
+              "ToolTip": "I:\\Workspace\\RaspberryPi5\\VS_VGDB\\AdjRaspi5qtSynth_2\\AdjRaspi5qtSynthApp_2\\AdjRaspi5qtSynthApp_2\\Dialog_PADsynthesizer.cpp",
+              "RelativeToolTip": "AdjRaspi5qtSynthApp_2\\Dialog_PADsynthesizer.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-12T10:21:14.006Z",
+              "EditorCaption": "",
+              "OwnerCaption": "Dialog_PADsynthesizer.cpp"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Dialog_AnalogSynth_1900x1000.cpp",
+              "DocumentMoniker": "I:\\Workspace\\RaspberryPi5\\VS_VGDB\\AdjRaspi5qtSynth_2\\AdjRaspi5qtSynthApp_2\\AdjRaspi5qtSynthApp_2\\Dialog_AnalogSynth_1900x1000.cpp",
+              "RelativeDocumentMoniker": "AdjRaspi5qtSynthApp_2\\Dialog_AnalogSynth_1900x1000.cpp",
+              "ToolTip": "I:\\Workspace\\RaspberryPi5\\VS_VGDB\\AdjRaspi5qtSynth_2\\AdjRaspi5qtSynthApp_2\\AdjRaspi5qtSynthApp_2\\Dialog_AnalogSynth_1900x1000.cpp",
+              "RelativeToolTip": "AdjRaspi5qtSynthApp_2\\Dialog_AnalogSynth_1900x1000.cpp",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABAAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-12T10:20:49.836Z",
+              "EditorCaption": "",
+              "OwnerCaption": "Dialog_AnalogSynth_1900x1000.cpp"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Dialog_WaveformSynthesizer.h",
+              "DocumentMoniker": "I:\\Workspace\\RaspberryPi5\\VS_VGDB\\AdjRaspi5qtSynth_2\\AdjRaspi5qtSynthApp_2\\AdjRaspi5qtSynthApp_2\\Dialog_WaveformSynthesizer.h",
+              "RelativeDocumentMoniker": "AdjRaspi5qtSynthApp_2\\Dialog_WaveformSynthesizer.h",
+              "ToolTip": "I:\\Workspace\\RaspberryPi5\\VS_VGDB\\AdjRaspi5qtSynth_2\\AdjRaspi5qtSynthApp_2\\AdjRaspi5qtSynthApp_2\\Dialog_WaveformSynthesizer.h",
+              "RelativeToolTip": "AdjRaspi5qtSynthApp_2\\Dialog_WaveformSynthesizer.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-12-11T21:22:47.943Z",
+              "EditorCaption": "",
+              "OwnerCaption": "Dialog_WaveformSynthesizer.h"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Dialog_PADsynthesizer.h",
+              "DocumentMoniker": "I:\\Workspace\\RaspberryPi5\\VS_VGDB\\AdjRaspi5qtSynth_2\\AdjRaspi5qtSynthApp_2\\AdjRaspi5qtSynthApp_2\\Dialog_PADsynthesizer.h",
+              "RelativeDocumentMoniker": "AdjRaspi5qtSynthApp_2\\Dialog_PADsynthesizer.h",
+              "ToolTip": "I:\\Workspace\\RaspberryPi5\\VS_VGDB\\AdjRaspi5qtSynth_2\\AdjRaspi5qtSynthApp_2\\AdjRaspi5qtSynthApp_2\\Dialog_PADsynthesizer.h",
+              "RelativeToolTip": "AdjRaspi5qtSynthApp_2\\Dialog_PADsynthesizer.h",
+              "ViewState": "AgIAAIMAAAAAAAAAAAAqwHkAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-12-11T21:37:40.318Z",
+              "EditorCaption": "",
+              "OwnerCaption": "Dialog_PADsynthesizer.h"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Dialog_AnalogSynth_1900x1000.h",
+              "DocumentMoniker": "I:\\Workspace\\RaspberryPi5\\VS_VGDB\\AdjRaspi5qtSynth_2\\AdjRaspi5qtSynthApp_2\\AdjRaspi5qtSynthApp_2\\Dialog_AnalogSynth_1900x1000.h",
+              "RelativeDocumentMoniker": "AdjRaspi5qtSynthApp_2\\Dialog_AnalogSynth_1900x1000.h",
+              "ToolTip": "I:\\Workspace\\RaspberryPi5\\VS_VGDB\\AdjRaspi5qtSynth_2\\AdjRaspi5qtSynthApp_2\\AdjRaspi5qtSynthApp_2\\Dialog_AnalogSynth_1900x1000.h",
+              "RelativeToolTip": "AdjRaspi5qtSynthApp_2\\Dialog_AnalogSynth_1900x1000.h",
+              "ViewState": "AgIAAEMDAAAAAAAAAAAqwMcCAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-09-08T18:46:42.314Z",
+              "EditorCaption": "",
+              "OwnerCaption": "Dialog_AnalogSynth_1900x1000.h"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "hammondOrgan.h",
+              "DocumentMoniker": "I:\\Workspace\\RaspberryPi5\\VS_VGDB\\AdjRaspi5qtSynth_2\\libAdjRaspi5Synth2\\LibAPI\\hammondOrgan.h",
+              "RelativeDocumentMoniker": "..\\libAdjRaspi5Synth2\\LibAPI\\hammondOrgan.h",
+              "ToolTip": "I:\\Workspace\\RaspberryPi5\\VS_VGDB\\AdjRaspi5qtSynth_2\\libAdjRaspi5Synth2\\LibAPI\\hammondOrgan.h",
+              "RelativeToolTip": "..\\libAdjRaspi5Synth2\\LibAPI\\hammondOrgan.h",
+              "ViewState": "AgIAACUAAAAAAAAAAAAYwDQAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-11-29T19:02:11.54Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "synthesizer.h",
+              "DocumentMoniker": "I:\\Workspace\\RaspberryPi5\\VS_VGDB\\AdjRaspi5qtSynth_2\\libAdjRaspi5Synth2\\LibAPI\\synthesizer.h",
+              "RelativeDocumentMoniker": "..\\libAdjRaspi5Synth2\\LibAPI\\synthesizer.h",
+              "ToolTip": "I:\\Workspace\\RaspberryPi5\\VS_VGDB\\AdjRaspi5qtSynth_2\\libAdjRaspi5Synth2\\LibAPI\\synthesizer.h",
+              "RelativeToolTip": "..\\libAdjRaspi5Synth2\\LibAPI\\synthesizer.h",
+              "ViewState": "AgIAAI4AAAAAAAAAAAAYwLIAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-11-28T09:50:50.817Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CMakeLists.txt",
+              "DocumentMoniker": "I:\\Workspace\\RaspberryPi5\\VS_VGDB\\AdjRaspi5qtSynth_2\\AdjRaspi5qtSynthApp_2\\AdjRaspi5qtSynthApp_2\\CMakeLists.txt",
+              "RelativeDocumentMoniker": "AdjRaspi5qtSynthApp_2\\CMakeLists.txt",
+              "ToolTip": "I:\\Workspace\\RaspberryPi5\\VS_VGDB\\AdjRaspi5qtSynth_2\\AdjRaspi5qtSynthApp_2\\AdjRaspi5qtSynthApp_2\\CMakeLists.txt*",
+              "RelativeToolTip": "AdjRaspi5qtSynthApp_2\\CMakeLists.txt*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-12-10T10:35:40.185Z",
+              "EditorCaption": "",
+              "OwnerCaption": "CMakeLists.txt"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "patches.cpp",
+              "DocumentMoniker": "I:\\Workspace\\RaspberryPi5\\VS_VGDB\\AdjRaspi5qtSynth_2\\libAdjRaspi5Synth2\\Patches\\patches.cpp",
+              "RelativeDocumentMoniker": "..\\libAdjRaspi5Synth2\\Patches\\patches.cpp",
+              "ToolTip": "I:\\Workspace\\RaspberryPi5\\VS_VGDB\\AdjRaspi5qtSynth_2\\libAdjRaspi5Synth2\\Patches\\patches.cpp",
+              "RelativeToolTip": "..\\libAdjRaspi5Synth2\\Patches\\patches.cpp",
+              "ViewState": "AgIAALQDAAAAAAAAAAAgwMkDAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-07T20:32:27.031Z",
+              "EditorCaption": "",
+              "OwnerCaption": "patches.cpp"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "instrumentsManager.cpp",
+              "DocumentMoniker": "I:\\Workspace\\RaspberryPi5\\VS_VGDB\\AdjRaspi5qtSynth_2\\libAdjRaspi5Synth2\\Instrument\\instrumentsManager.cpp",
+              "RelativeDocumentMoniker": "..\\libAdjRaspi5Synth2\\Instrument\\instrumentsManager.cpp",
+              "ToolTip": "I:\\Workspace\\RaspberryPi5\\VS_VGDB\\AdjRaspi5qtSynth_2\\libAdjRaspi5Synth2\\Instrument\\instrumentsManager.cpp",
+              "RelativeToolTip": "..\\libAdjRaspi5Synth2\\Instrument\\instrumentsManager.cpp",
+              "ViewState": "AgIAALEBAAAAAAAAAAAgwNUBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-07T20:30:10.824Z",
+              "EditorCaption": "",
+              "OwnerCaption": "instrumentsManager.cpp"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Dialog_MidiMixer.cpp",
+              "DocumentMoniker": "I:\\Workspace\\RaspberryPi5\\VS_VGDB\\AdjRaspi5qtSynth_2\\AdjRaspi5qtSynthApp_2\\AdjRaspi5qtSynthApp_2\\Dialog_MidiMixer.cpp",
+              "RelativeDocumentMoniker": "AdjRaspi5qtSynthApp_2\\Dialog_MidiMixer.cpp",
+              "ToolTip": "I:\\Workspace\\RaspberryPi5\\VS_VGDB\\AdjRaspi5qtSynth_2\\AdjRaspi5qtSynthApp_2\\AdjRaspi5qtSynthApp_2\\Dialog_MidiMixer.cpp",
+              "RelativeToolTip": "AdjRaspi5qtSynthApp_2\\Dialog_MidiMixer.cpp",
+              "ViewState": "AgIAAJ0FAAAAAAAAAAAiwKoFAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-07T16:21:18.736Z",
+              "EditorCaption": "",
+              "OwnerCaption": "Dialog_MidiMixer.cpp"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Dialog_MidiMixer_GuiEvents.cpp",
+              "DocumentMoniker": "I:\\Workspace\\RaspberryPi5\\VS_VGDB\\AdjRaspi5qtSynth_2\\AdjRaspi5qtSynthApp_2\\AdjRaspi5qtSynthApp_2\\Dialog_MidiMixer_GuiEvents.cpp",
+              "RelativeDocumentMoniker": "AdjRaspi5qtSynthApp_2\\Dialog_MidiMixer_GuiEvents.cpp",
+              "ToolTip": "I:\\Workspace\\RaspberryPi5\\VS_VGDB\\AdjRaspi5qtSynth_2\\AdjRaspi5qtSynthApp_2\\AdjRaspi5qtSynthApp_2\\Dialog_MidiMixer_GuiEvents.cpp",
+              "RelativeToolTip": "AdjRaspi5qtSynthApp_2\\Dialog_MidiMixer_GuiEvents.cpp",
+              "ViewState": "AgIAAJkFAAAAAAAAAAAqwKcFAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-07T15:33:43.993Z",
+              "EditorCaption": "",
+              "OwnerCaption": "Dialog_MidiMixer_GuiEvents.cpp"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "libAdjRaspi5Synth2.cpp",
+              "DocumentMoniker": "I:\\Workspace\\RaspberryPi5\\VS_VGDB\\AdjRaspi5qtSynth_2\\libAdjRaspi5Synth2\\libAdjRaspi5Synth2.cpp",
+              "RelativeDocumentMoniker": "..\\libAdjRaspi5Synth2\\libAdjRaspi5Synth2.cpp",
+              "ToolTip": "I:\\Workspace\\RaspberryPi5\\VS_VGDB\\AdjRaspi5qtSynth_2\\libAdjRaspi5Synth2\\libAdjRaspi5Synth2.cpp",
+              "RelativeToolTip": "..\\libAdjRaspi5Synth2\\libAdjRaspi5Synth2.cpp",
+              "ViewState": "AgIAAHkLAAAAAAAAAAAAAIELAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-11-30T20:50:44.208Z",
+              "EditorCaption": "",
+              "OwnerCaption": "libAdjRaspi5Synth2.cpp"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "hammondOrganPresets.cpp",
+              "DocumentMoniker": "I:\\Workspace\\RaspberryPi5\\VS_VGDB\\AdjRaspi5qtSynth_2\\libAdjRaspi5Synth2\\Instrument\\hammondOrganPresets.cpp",
+              "RelativeDocumentMoniker": "..\\libAdjRaspi5Synth2\\Instrument\\hammondOrganPresets.cpp",
+              "ToolTip": "I:\\Workspace\\RaspberryPi5\\VS_VGDB\\AdjRaspi5qtSynth_2\\libAdjRaspi5Synth2\\Instrument\\hammondOrganPresets.cpp",
+              "RelativeToolTip": "..\\libAdjRaspi5Synth2\\Instrument\\hammondOrganPresets.cpp",
+              "ViewState": "AgIAAJMAAAAAAAAAAAAswKIAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-11-30T15:01:51.707Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "instrumentHammondOrgan.cpp",
+              "DocumentMoniker": "I:\\Workspace\\RaspberryPi5\\VS_VGDB\\AdjRaspi5qtSynth_2\\libAdjRaspi5Synth2\\Instrument\\instrumentHammondOrgan.cpp",
+              "RelativeDocumentMoniker": "..\\libAdjRaspi5Synth2\\Instrument\\instrumentHammondOrgan.cpp",
+              "ToolTip": "I:\\Workspace\\RaspberryPi5\\VS_VGDB\\AdjRaspi5qtSynth_2\\libAdjRaspi5Synth2\\Instrument\\instrumentHammondOrgan.cpp",
+              "RelativeToolTip": "..\\libAdjRaspi5Synth2\\Instrument\\instrumentHammondOrgan.cpp",
+              "ViewState": "AgIAADEBAAAAAAAAAAAYwEABAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-11-30T14:54:26.209Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "HttpBridge_IntParamsDispatcher.cpp",
+              "DocumentMoniker": "I:\\Workspace\\RaspberryPi5\\VS_VGDB\\AdjRaspi5qtSynth_2\\libAdjRaspi5Synth2\\HTTP\\HttpBridge_IntParamsDispatcher.cpp",
+              "RelativeDocumentMoniker": "..\\libAdjRaspi5Synth2\\HTTP\\HttpBridge_IntParamsDispatcher.cpp",
+              "ToolTip": "I:\\Workspace\\RaspberryPi5\\VS_VGDB\\AdjRaspi5qtSynth_2\\libAdjRaspi5Synth2\\HTTP\\HttpBridge_IntParamsDispatcher.cpp",
+              "RelativeToolTip": "..\\libAdjRaspi5Synth2\\HTTP\\HttpBridge_IntParamsDispatcher.cpp",
+              "ViewState": "AgIAAPEAAAAAAAAAAAAYwAUBAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-11-29T18:43:56.283Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "InitDictionaries.cpp",
+              "DocumentMoniker": "I:\\Workspace\\RaspberryPi5\\VS_VGDB\\AdjRaspi5qtSynth_2\\AdjRaspi5qtSynthApp_2\\AdjRaspi5qtSynthApp_2\\InitDictionaries.cpp",
+              "RelativeDocumentMoniker": "AdjRaspi5qtSynthApp_2\\InitDictionaries.cpp",
+              "ToolTip": "I:\\Workspace\\RaspberryPi5\\VS_VGDB\\AdjRaspi5qtSynth_2\\AdjRaspi5qtSynthApp_2\\AdjRaspi5qtSynthApp_2\\InitDictionaries.cpp",
+              "RelativeToolTip": "AdjRaspi5qtSynthApp_2\\InitDictionaries.cpp",
+              "ViewState": "AgIAACIAAAAAAAAAAAAIwDkAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-11-28T10:02:20.516Z",
+              "EditorCaption": "",
+              "OwnerCaption": "InitDictionaries.cpp"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Dialog_HammondOrgan.cpp",
+              "DocumentMoniker": "I:\\Workspace\\RaspberryPi5\\VS_VGDB\\AdjRaspi5qtSynth_2\\AdjRaspi5qtSynthApp_2\\AdjRaspi5qtSynthApp_2\\Dialog_HammondOrgan.cpp",
+              "RelativeDocumentMoniker": "AdjRaspi5qtSynthApp_2\\Dialog_HammondOrgan.cpp",
+              "ToolTip": "I:\\Workspace\\RaspberryPi5\\VS_VGDB\\AdjRaspi5qtSynth_2\\AdjRaspi5qtSynthApp_2\\AdjRaspi5qtSynthApp_2\\Dialog_HammondOrgan.cpp",
+              "RelativeToolTip": "AdjRaspi5qtSynthApp_2\\Dialog_HammondOrgan.cpp",
+              "ViewState": "AgIAAB8EAAAAAAAAAAAYwDQEAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-11-28T09:48:47Z",
+              "EditorCaption": "",
+              "OwnerCaption": "Dialog_HammondOrgan.cpp"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "WidgetsSelection.cpp",
+              "DocumentMoniker": "I:\\Workspace\\RaspberryPi5\\VS_VGDB\\AdjRaspi5qtSynth_2\\AdjRaspi5qtSynthApp_2\\AdjRaspi5qtSynthApp_2\\WidgetsSelection.cpp",
+              "RelativeDocumentMoniker": "AdjRaspi5qtSynthApp_2\\WidgetsSelection.cpp",
+              "ToolTip": "I:\\Workspace\\RaspberryPi5\\VS_VGDB\\AdjRaspi5qtSynth_2\\AdjRaspi5qtSynthApp_2\\AdjRaspi5qtSynthApp_2\\WidgetsSelection.cpp",
+              "RelativeToolTip": "AdjRaspi5qtSynthApp_2\\WidgetsSelection.cpp",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAYwG8AAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-11-27T21:02:55.302Z",
+              "EditorCaption": "",
+              "OwnerCaption": "WidgetsSelection.cpp"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MainWindow.cpp",
+              "DocumentMoniker": "I:\\Workspace\\RaspberryPi5\\VS_VGDB\\AdjRaspi5qtSynth_2\\AdjRaspi5qtSynthApp_2\\AdjRaspi5qtSynthApp_2\\MainWindow.cpp",
+              "RelativeDocumentMoniker": "AdjRaspi5qtSynthApp_2\\MainWindow.cpp",
+              "ToolTip": "I:\\Workspace\\RaspberryPi5\\VS_VGDB\\AdjRaspi5qtSynth_2\\AdjRaspi5qtSynthApp_2\\AdjRaspi5qtSynthApp_2\\MainWindow.cpp",
+              "RelativeToolTip": "AdjRaspi5qtSynthApp_2\\MainWindow.cpp",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAhwD0AAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-11-27T21:00:17.552Z",
+              "EditorCaption": "",
+              "OwnerCaption": "MainWindow.cpp"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -123,6 +123,8 @@ class GuiNavigator : public QObject
 	void register_widget_simple(QWidget *widget, const QString &name);
 	void unregister_dialog(QWidget *dialog);
 
+	void deactivate_dialog(QWidget *dialog);
+
 	// Set white frame widgets for a specific frame
 	void set_white_frame_widgets(QWidget *dialog, int tab_index, int frame_index,
 								 CustomFrame *widget1, CustomFrame *widget2 = nullptr,

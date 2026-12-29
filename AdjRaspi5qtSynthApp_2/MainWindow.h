@@ -1,15 +1,30 @@
 /**
-*	@file		MainWindow.h
-*	@author		Nahum Budin
-*	@date		22-Sep-2025
-*	@version	1.1 
-*					1. Refactoring rename modules to instruments
-*	
-*	History:
-*			Version	1.0		8-May-2024
-*
-*	@brief		Application Main Window that hosts the instruments pannels.
-*/
+ *	@file		MainWindow.h
+ *	@author		Nahum Budin
+ *	*@date		15-Dec-2026
+ *	@version	2.1
+ *					1. Added Waveform Synthesizer instrument to the main window.
+ *
+ *	@brief		Application Main Window that hosts the modules pannels as acolomn.
+ *
+ *	History:	version 2.0 30-Apr-2026
+ *					1. Add auto-arrangement of open instrument panels in the main window.
+ *					2. Added instruments.
+ *					3. Prevent crashes when main window is not available in callback wrappers.
+ *					4. Added null checks to prevent crashes when calling a null pointer.
+ *					5. Added save/load patch file threads to prevent GUI blocking during file operations.
+ *					6. Dealing with null pointers when adding instruments.
+ *					7. Adding vectors bounding checks to prevent out-of-bounds access.
+ *					8. Adding Recording and HTTP Server (REST APi) Dialogs.
+ *					9. Adding widgets selection for ML training.
+ *
+ *				version 1.1	22-Sep-2025
+ *					1.Code refactoring and comments
+ *					2. Added support for GUI Navigator and Windows Manager
+ *					3. Update cleanup code
+ *
+ *				version 1.0		8-May-2024  initial
+ */
 
 #pragma once
 
@@ -121,6 +136,7 @@ public slots:
 	void on_add_adj_karplus_strong_strings_synth_instrument();
 	void on_add_adj_morphed_sin_synth_instrument();
 	void on_add_adj_pad_synth_instrument();
+	void on_add_adj_waveform_synth_instrument();
 	void on_add_adj_midi_player_instrument();
 	void on_add_adj_reverb_effect_instrument();
 	void on_add_adj_distortion_effect_instrument();
@@ -234,6 +250,7 @@ private:
 	QAction *add_adj_karplus_strong_strings_synth_act;
 	QAction *add_adj_morphed_sin_synth_act;
 	QAction *add_adj_pad_synth_act;
+	QAction *add_adj_waveform_synth_act;
 	QAction *add_adj_midi_player_act;
 	QAction *add_adj_reverb_effect_act;
 	QAction *add_adj_distortion_effect_act;

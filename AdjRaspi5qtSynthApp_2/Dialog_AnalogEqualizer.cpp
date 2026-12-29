@@ -619,11 +619,19 @@ void Dialog_AnalogEqualizer::showEvent(QShowEvent *event)
 	// Re-register callback when showing
 	mod_synth_register_callback_control_box_event_update_ui(
 		&analog_equalizer_control_box_event_update_ui_callback_wrapper);
+
+	GuiNavigator::get_instance()->focus_on_dialog(this);
 }
 
 void Dialog_AnalogEqualizer::on_dialog_close()
 {
 	hide();
+}
+
+void Dialog_AnalogEqualizer::hideEvent(QHideEvent *event)
+{
+	QDialog::hideEvent(event);
+	GuiNavigator::get_instance()->deactivate_dialog(this);
 }
 
 void Dialog_AnalogEqualizer::start_update_timer(int interval)

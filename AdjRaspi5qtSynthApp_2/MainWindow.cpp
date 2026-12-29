@@ -1,8 +1,13 @@
 /**
  *	@file		MainWindow.cpp
  *	@author		Nahum Budin
- *	@date		30-Apr-2026
- *	@version	2.0
+ *	@date		15-Dec-2026
+ *	@version	2.1
+ *					1. Added Waveform Synthesizer instrument to the main window.
+ *
+ *	@brief		Application Main Window that hosts the modules pannels as acolomn.
+ *
+ *	History:	version 2.0 30-Apr-2026
  *					1. Add auto-arrangement of open instrument panels in the main window.
  *					2. Added instruments.
  *					3. Prevent crashes when main window is not available in callback wrappers.
@@ -13,10 +18,7 @@
  *					8. Adding Recording and HTTP Server (REST APi) Dialogs.
  *					9. Adding widgets selection for ML training.
  *
- *
- *	@brief		Application Main Window that hosts the modules pannels as acolomn.
- *
- *	History:	version 1.1	22-Sep-2025
+ *				version 1.1	22-Sep-2025
  *					1.Code refactoring and comments
  *					2. Added support for GUI Navigator and Windows Manager
  *					3. Update cleanup code
@@ -283,6 +285,8 @@ MainWindow::MainWindow(QWidget *parent) : QMainWindow(parent),
 		en_instruments_ids_t::adj_mso_synth;
 	instruments_ids_map[_INSTRUMENT_NAME_PAD_SYNTH_STR_KEY] =
 		en_instruments_ids_t::adj_pad_synth;
+	instruments_ids_map[_INSTRUMENT_NAME_WAVEFORM_SYNTH_STR_KEY] =
+		en_instruments_ids_t::adj_waveform_synthesizer;
 	instruments_ids_map[_INSTRUMENT_NAME_MIDI_PLAYER_STR_KEY] =
 		en_instruments_ids_t::adj_midi_player;
 	instruments_ids_map[_INSTRUMENT_NAME_MIDI_MIXER_STR_KEY] =
@@ -681,6 +685,10 @@ void MainWindow::create_actions()
 	add_adj_pad_synth_act = new QAction(tr("&PADsynth"), this);
 	add_adj_pad_synth_act->setStatusTip(tr("Open AdjHeart PADsynth Synth"));
 	connect(add_adj_pad_synth_act, SIGNAL(triggered()), this, SLOT(on_add_adj_pad_synth_instrument()));
+
+	add_adj_waveform_synth_act = new QAction(tr("&Waveform Synth"), this);
+	add_adj_waveform_synth_act->setStatusTip(tr("Open AdjHeart Waveform Synth"));
+	connect(add_adj_waveform_synth_act, SIGNAL(triggered()), this, SLOT(on_add_adj_waveform_synth_instrument()));
 	
 	add_adj_midi_player_act = new QAction(tr("&MIDI Player"), this);
 	add_adj_midi_player_act->setStatusTip(tr("Open AdjHeart MIDI Player"));
@@ -906,6 +914,7 @@ void MainWindow::create_menus()
 	add_module_menu->addAction(add_adj_karplus_strong_strings_synth_act);
 	add_module_menu->addAction(add_adj_morphed_sin_synth_act);	
 	add_module_menu->addAction(add_adj_pad_synth_act);
+	add_module_menu->addAction(add_adj_waveform_synth_act);
 
 	// Add Synth Patches submenu
 	add_module_menu->addSeparator();
@@ -1030,6 +1039,7 @@ InstrumentPannel *MainWindow::add_instrument_pannel(QString instrument_name_stri
 		instrument_name_string == _INSTRUMENT_NAME_KARPLUS_STRONG_STRING_SYNTH_STR_KEY ||
 		instrument_name_string == _INSTRUMENT_NAME_MSO_SYNTH_STR_KEY ||
 		instrument_name_string == _INSTRUMENT_NAME_PAD_SYNTH_STR_KEY ||
+		instrument_name_string == _INSTRUMENT_NAME_WAVEFORM_SYNTH_STR_KEY ||
 		instrument_name_string == _INSTRUMENT_NAME_SYNTH_PRESET_1_STR_KEY ||
 		instrument_name_string == _INSTRUMENT_NAME_SYNTH_PRESET_2_STR_KEY ||
 		instrument_name_string == _INSTRUMENT_NAME_SYNTH_PRESET_3_STR_KEY ||
@@ -1152,6 +1162,17 @@ void MainWindow::update_add_instrument_menu_status()
 	{
 		add_adj_pad_synth_act->setText(tr("&PADsynth"));
 		add_adj_pad_synth_act->setEnabled(true);
+	}
+
+	if (is_instrument_openned(en_instruments_ids_t::adj_waveform_synthesizer) >= 0)
+	{
+		add_adj_waveform_synth_act->setText(tr("✓ Waveform Synth"));
+		add_adj_waveform_synth_act->setEnabled(false);
+	}
+	else
+	{
+		add_adj_waveform_synth_act->setText(tr("&Waveform Synth"));
+		add_adj_waveform_synth_act->setEnabled(true);
 	}
 
 	if (is_instrument_openned(en_instruments_ids_t::adj_midi_player) >= 0)
@@ -1756,6 +1777,23 @@ void MainWindow::on_add_adj_pad_synth_instrument()
 		else
 		{
 			QMessageBox::warning(this, "Error", "Failed to create PAD Synth panel");
+		}
+	}
+}
+
+void MainWindow::on_add_adj_waveform_synth_instrument()
+{
+	if ((is_instrument_openned(en_instruments_ids_t::adj_waveform_synthesizer) < 0) &&
+		(active_instruments_list.size() < MAX_NUM_OF_MODULES))
+	{
+		InstrumentPannel *newPannel = add_instrument_pannel(_INSTRUMENT_NAME_WAVEFORM_SYNTH_STR_KEY);
+		if (newPannel != nullptr)
+		{
+			newPannel->set_frame_color(_INSTRUMENT_PANNEL_FRAME_COLOR_PLAYER);
+		}
+		else
+		{
+			QMessageBox::warning(this, "Error", "Failed to create Waveform Synth panel");
 		}
 	}
 }
@@ -2506,6 +2544,7 @@ int MainWindow::get_panel_type_order(const QString &instrument_name)
 		instrument_name == _INSTRUMENT_NAME_KARPLUS_STRONG_STRING_SYNTH_STR_KEY ||
 		instrument_name == _INSTRUMENT_NAME_MSO_SYNTH_STR_KEY ||
 		instrument_name == _INSTRUMENT_NAME_PAD_SYNTH_STR_KEY ||
+		instrument_name == _INSTRUMENT_NAME_WAVEFORM_SYNTH_STR_KEY ||
 		instrument_name == _INSTRUMENT_NAME_SYNTH_PRESET_1_STR_KEY ||
 		instrument_name == _INSTRUMENT_NAME_SYNTH_PRESET_2_STR_KEY ||
 		instrument_name == _INSTRUMENT_NAME_SYNTH_PRESET_3_STR_KEY ||
@@ -2654,7 +2693,7 @@ void MainWindow::on_preset_file_loaded(const QString &s)
 {
 	mod_synth_trigger_analog_selective_update(ANALOG_UPDATE_OSC1 | ANALOG_UPDATE_OSC2 |
 											  ANALOG_UPDATE_NOISE | ANALOG_UPDATE_KPS |
-											  ANALOG_UPDATE_MSO | ANALOG_UPDATE_PAD |
+											  ANALOG_UPDATE_MSO | ANALOG_UPDATE_PAD | ANALOG_UPDATE_WAVEFORM |
 											  ANALOG_UPDATE_FILTERS | ANALOG_UPDATE_DISTORTION |
 											  ANALOG_UPDATE_AMPS | ANALOG_UPDATE_ADSRS | ANALOG_UPDATE_LFOS);
 }

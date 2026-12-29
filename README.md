@@ -50,6 +50,12 @@
 
 ![Morphed Sine MSO Synth](Screenshots/MSO_MorphedSineSynth.jpg)
 
+### Waveform Synth
+[Listen to Audio Demo](https://nahumbudin.github.io/AdjRaspi5qtSynthApp_2/Audio/WaveformSynth.mp3)
+
+
+![Waveform Synth](Screenshots/WaveformSynth.jpg)
+
 ### Keyboard Mapping Panel
 ![Keyboard Mapping Panel](Screenshots/KeyboardMapper.jpg)
 

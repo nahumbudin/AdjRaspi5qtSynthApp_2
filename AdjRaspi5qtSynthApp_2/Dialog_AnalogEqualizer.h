@@ -43,6 +43,7 @@ class Dialog_AnalogEqualizer : public QDialog
 	virtual void update_gui(); // Called by a Timer
 	void closeEvent(QCloseEvent *event);
 	void showEvent(QShowEvent *event);
+	void hideEvent(QHideEvent *event);
 
   private slots:
 	// Slot that handles the actual UI update (runs in GUI thread)

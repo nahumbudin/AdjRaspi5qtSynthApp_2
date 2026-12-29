@@ -44,3 +44,7 @@ lfo
 client
 auto
 midi
+wave
+mode
+s
+cl
