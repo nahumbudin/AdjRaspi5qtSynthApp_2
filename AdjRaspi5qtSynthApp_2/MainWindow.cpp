@@ -916,9 +916,9 @@ void MainWindow::create_menus()
 	add_module_menu->addAction(add_adj_pad_synth_act);
 	add_module_menu->addAction(add_adj_waveform_synth_act);
 
-	// Add Synth Patches submenu
+	// Add Synth Presets submenu
 	add_module_menu->addSeparator();
-	synth_patches_menu = add_module_menu->addMenu(tr("&Synth Patches"));
+	synth_patches_menu = add_module_menu->addMenu(tr("&Synth Presets"));
 	for (int i = 0; i < 16; i++)
 	{
 		synth_patches_menu->addAction(load_preset_actions[i]);

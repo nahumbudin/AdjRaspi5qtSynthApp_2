@@ -1,5 +1,9 @@
 # AdjRaspi5qtSynthApp_2
 
+## The audio short excerpts presented in this repository are non-commercial technical demonstrations generated directly by the AdjHeart Modular Synthesizer software and hardware for educational, research, and evaluation purposes only.
+
+# The AdjHeart Synthesizer Hardware Control Box
+
 ### Device
 ![Device.](Screenshots/Raspi5Synth_2_Top.jpg)
 
@@ -9,7 +13,9 @@
 ### Assembly Bottom
 ![Assembly Bottom.](Screenshots/Raspi5Synth_2_Bottom.jpg)
 
-## Screenshots
+# Screenshots
+
+## Dialogs
 
 ### Main Patch - An uploaded collection of modules
 ![Main Patch](Screenshots/MainPatch.jpg)
@@ -64,4 +70,38 @@
 
 ### HTTP Server Control Panel (Remote REST API Control)
 ![HTTP Server Control Panel](Screenshots/REST_API_HTTPserver.jpg)
+
+## Menus
+
+### Main Toolbar
+![HTTP Server Control Panel](Screenshots/MainToolbar.jpg)
+
+### Files Menu
+![HTTP Server Control Panel](Screenshots/FileMenu.jpg)
+
+### Settings Menu
+![HTTP Server Control Panel](Screenshots/SettingsLFOsyncMenu.jpg)
+
+![HTTP Server Control Panel](Screenshots/SettingsMIDImappingModeMenu.jpg)
+
+### View Menu
+![HTTP Server Control Panel](Screenshots/ViewMenu.jpg)
+
+### Widgets Selection Menu
+![HTTP Server Control Panel](Screenshots/WidgetsSelectionMenu.jpg)
+
+### Add Instrument Menu
+![HTTP Server Control Panel](Screenshots/AddInstrumentMenu.jpg)
+
+![HTTP Server Control Panel](Screenshots/AddInstrumentsPresetsMenu.jpg)
+
+### Sketches Menu
+![HTTP Server Control Panel](Screenshots/SketchesMenu.jpg)
+
+### Window Menu
+![HTTP Server Control Panel](Screenshots/WindowMenu.jpg)
+
+
+# 
+
 
